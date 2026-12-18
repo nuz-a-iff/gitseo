@@ -13,7 +13,7 @@ from bs4 import BeautifulSoup
 # ==============================================================================
 # SINGLE-URL CONFIGURATION
 # ==============================================================================
-DEFAULT_TARGET_URL = "https://coinplayhub.bet"
+DEFAULT_TARGET_URL = "https://example.com"
 MAX_SITE_PAGES = 8
 
 OPR_API_KEY = os.environ.get("OPR_API_KEY", "")
@@ -43,7 +43,8 @@ NOISE_DOMAINS = {
     "wikimedia.org", "amazon.com", "apple.com", "microsoft.com", "github.com",
     "medium.com", "quora.com", "tiktok.com", "vimeo.com", "wordpress.org",
     "w3.org", "cloudflare.com", "schema.org", "duckduckgo.com", "bing.com",
-    "yahoo.com", "brave.com", "youtu.be", "bit.ly", "t.co", "archive.org"
+    "yahoo.com", "brave.com", "youtu.be", "bit.ly", "t.co", "archive.org",
+    "msn.com", "go.microsoft.com"
 }
 
 SKIP_EXTENSIONS = (
@@ -68,7 +69,7 @@ def normalize_url(raw_url):
 
 def extract_domain(url):
     try:
-        if "duckduckgo.com/l/?" in url:
+        if "duckduckgo.com/l/" in url:
             qs = parse_qs(urlparse(url).query)
             if "uddg" in qs:
                 url = unquote(qs["uddg"][0])
@@ -263,33 +264,34 @@ def crawl_multipage_site(urls, target_domain, preloaded_first=None):
 
 
 # ==============================================================================
-# MULTI-ENGINE SERP + COMMON CRAWL COMPETITOR DISCOVERY (ANTI-BLOCK FALLBACKS)
+# CLOUD-PROOF COMPETITOR DISCOVERY (BING RSS + DDG + COMMON CRAWL)
 # ==============================================================================
-def search_serp_multi_engine(query, max_results=15):
-    """Tries DuckDuckGo HTML, then DuckDuckGo Lite, then Brave Search HTML."""
-    # Engine 1: DuckDuckGo HTML
+def search_serp_cloud_safe(query, max_results=15):
+    """Uses Bing Search RSS feed first (works on GitHub Actions IPs), then DDG Lite fallback."""
+    # Engine 1: Bing Web Search RSS XML
     try:
-        url = f"https://html.duckduckgo.com/html/?q={requests.utils.quote(query)}"
-        res = requests.get(url, headers=HEADERS, timeout=12)
-        if res.status_code == 200 and "anomaly-modal" not in res.text:
-            soup = BeautifulSoup(res.text, "html.parser")
+        rss_url = f"https://www.bing.com/search?q={requests.utils.quote(query)}&format=rss"
+        res = requests.get(rss_url, headers=HEADERS, timeout=12)
+        if res.status_code == 200 and "<item>" in res.text:
+            root = ET.fromstring(res.content)
             results = []
-            for idx, link_el in enumerate(soup.select("a.result__a"), start=1):
-                href = link_el.get("href", "")
-                dom = extract_domain(href)
-                if dom:
-                    results.append({"position": idx, "domain": dom, "url": href})
+            for idx, item in enumerate(root.findall(".//item"), start=1):
+                link_el = item.find("link")
+                if link_el is not None and link_el.text:
+                    href = link_el.text.strip()
+                    dom = extract_domain(href)
+                    if dom:
+                        results.append({"position": idx, "domain": dom, "url": href})
                 if len(results) >= max_results:
                     break
             if results:
                 return results
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"[WARN] Bing RSS error for '{query}': {e}")
 
     # Engine 2: DuckDuckGo Lite
     try:
-        url = "https://lite.duckduckgo.com/lite/"
-        res = requests.post(url, data={"q": query}, headers=HEADERS, timeout=12)
+        res = requests.post("https://lite.duckduckgo.com/lite/", data={"q": query}, headers=HEADERS, timeout=12)
         if res.status_code == 200:
             soup = BeautifulSoup(res.text, "html.parser")
             results = []
@@ -305,43 +307,23 @@ def search_serp_multi_engine(query, max_results=15):
     except Exception:
         pass
 
-    # Engine 3: Brave Search Web HTML
-    try:
-        url = f"https://search.brave.com/search?q={requests.utils.quote(query)}&source=web"
-        res = requests.get(url, headers=HEADERS, timeout=12)
-        if res.status_code == 200:
-            soup = BeautifulSoup(res.text, "html.parser")
-            results = []
-            pos = 1
-            for a in soup.find_all("a", href=True):
-                href = a["href"]
-                if href.startswith("http"):
-                    dom = extract_domain(href)
-                    if dom and not any(dom.endswith(nd) for nd in NOISE_DOMAINS):
-                        if not any(r["domain"] == dom for r in results):
-                            results.append({"position": pos, "domain": dom, "url": href})
-                            pos += 1
-                if len(results) >= max_results:
-                    break
-            if results:
-                return results
-    except Exception:
-        pass
-
     return []
 
 
-def discover_competitors_via_common_crawl(keywords, target_domain, max_domains=6):
-    """Fallback: queries Common Crawl's open CDX API for domains whose URL paths match your top keywords."""
+def discover_competitors_via_common_crawl(keywords, target_domain):
+    """Queries Common Crawl CDX index using individual topic words for broad domain matching."""
     found = Counter()
     try:
         coll_res = requests.get("https://index.commoncrawl.org/collinfo.json", timeout=10).json()
         cdx_api = coll_res[0]["cdx-api"]
+        topic_words = []
         for kw in keywords[:3]:
-            slug = "-".join(re.findall(r"[a-z0-9]+", kw.lower())[:3])
-            if len(slug) < 5:
-                continue
-            q_url = f"{cdx_api}?url=*{slug}*&output=json&limit=30"
+            for w in re.findall(r"[a-z]{5,}", kw.lower()):
+                if w not in STOP_WORDS and w not in topic_words:
+                    topic_words.append(w)
+
+        for word in topic_words[:3]:
+            q_url = f"{cdx_api}?url=*{word}*&output=json&limit=40"
             res = requests.get(q_url, timeout=15)
             for line in res.text.strip().splitlines():
                 if not line:
@@ -366,7 +348,7 @@ def discover_competitors_and_keywords(target_domain, own_keywords, max_competito
 
     print(f"[INFO] Searching SERPs for extracted keywords: {own_keywords[:5]}")
     for kw in own_keywords[:5]:
-        serp = search_serp_multi_engine(kw, max_results=15)
+        serp = search_serp_cloud_safe(kw, max_results=15)
         print(f"[INFO] SERP results for '{kw}': {len(serp)} domains found")
         serp_cache[kw] = serp
         for item in serp:
@@ -376,14 +358,14 @@ def discover_competitors_and_keywords(target_domain, own_keywords, max_competito
             if any(dom == nd or dom.endswith("." + nd) for nd in NOISE_DOMAINS):
                 continue
             competitor_hits[dom] += (16 - min(item["position"], 15))
-        time.sleep(1.0)
+        time.sleep(0.8)
 
     if not competitor_hits:
-        print("[INFO] SERP engines returned 0 results (likely IP rate limit). Running Common Crawl fallback...")
+        print("[INFO] SERP engines returned 0 non-noise domains. Running Common Crawl topic fallback...")
         competitor_hits = discover_competitors_via_common_crawl(own_keywords, target_domain)
 
     top_competitors = [dom for dom, _ in competitor_hits.most_common(max_competitors)]
-    print(f"[INFO] Discovered competitors: {top_competitors}")
+    print(f"[INFO] Final discovered competitors: {top_competitors}")
 
     own_lower = {k.lower() for k in own_keywords}
     competitor_profiles = []
@@ -519,8 +501,8 @@ def main():
     for kw in own_keywords:
         serp = serp_cache.get(kw)
         if serp is None:
-            serp = search_serp_multi_engine(kw, max_results=15)
-            time.sleep(0.8)
+            serp = search_serp_cloud_safe(kw, max_results=15)
+            time.sleep(0.6)
 
         rank = "Not in Top 15"
         for item in serp:
