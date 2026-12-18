@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Free GitHub Multi-Page Auto-SEO Suite</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 1080px; margin: 2rem auto; padding: 0 1rem; background: #f8fafc; color: #0f172a; }
+    .card { background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 1.5rem; }
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: white; padding: 1.75rem; border-radius: 10px; margin-bottom: 1.5rem; }
+    .hero h1 { margin: 0 0 0.4rem 0; font-size: 1.65rem; }
+    .hero p { margin: 0; color: #cbd5e1; font-size: 0.95rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid #e2e8f0; word-break: break-word; vertical-align: top; }
+    .badge { background: #e0f2fe; color: #0369a1; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.85rem; font-weight: 600; display: inline-block; }
+    .gap-pill { background: #fef3c7; color: #92400e; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; display: inline-block; margin: 0.15rem 0.2rem 0.15rem 0; cursor: pointer; }
+    .kw-pill { background: #f1f5f9; color: #334155; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem; display: inline-block; margin: 0.15rem 0.2rem 0.15rem 0; cursor: pointer; }
+    .score { background: #dcfce7; color: #15803d; padding: 0.25rem 0.5rem; border-radius: 4px; font-weight: 700; }
+    .kd-easy { background: #dcfce7; color: #15803d; padding: 0.25rem 0.55rem; border-radius: 4px; font-weight: 700; font-size: 0.85rem; }
+    .kd-med { background: #fef9c3; color: #854d0e; padding: 0.25rem 0.55rem; border-radius: 4px; font-weight: 700; font-size: 0.85rem; }
+    .kd-hard { background: #fee2e2; color: #b91c1c; padding: 0.25rem 0.55rem; border-radius: 4px; font-weight: 700; font-size: 0.85rem; }
+    .overlap-high { background: #ede9fe; color: #5b21b6; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.82rem; font-weight: 600; }
+    .overlap-mid { background: #f1f5f9; color: #334155; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.82rem; font-weight: 600; }
+    .error { color: #b91c1c; font-weight: 500; }
+    .controls { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.75rem; }
+    input[type="text"] { padding: 0.6rem 0.8rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; flex: 1; min-width: 240px; }
+    button { background: #0284c7; color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; cursor: pointer; }
+    button:hover { background: #0369a1; }
+    .tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .tab-btn { background: #e2e8f0; color: #0f172a; }
+    .tab-btn.active { background: #0f172a; color: white; }
+    .meta-note { font-size: 0.85rem; color: #64748b; margin-top: 0.5rem; }
+    .kw-link { color: #0284c7; font-weight: 600; cursor: pointer; text-decoration: underline; }
+    .action-banner { background: #eff6ff; border: 1px solid #bfdbfe; padding: 0.9rem 1.1rem; border-radius: 8px; margin-bottom: 1.5rem; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Multi-Page Auto-Discovery GitHub SEO Suite</h1>
+    <p id="updated">Loading report...</p>
+  </div>
+
+  <div class="action-banner">
+    <strong>Single-Link Site-Wide Analysis:</strong> Go to your GitHub repository &rarr; <strong>Actions</strong> &rarr; <strong>Auto SEO Discovery &amp; Tracker</strong> &rarr; <strong>Run workflow</strong> and enter one URL. The crawler automatically reads <code>sitemap.xml</code> &amp; internal links across up to 8 pages, extracts site-wide topics, discovers competitors &amp; their top pages, and maps keyword gaps.
+  </div>
+
+  <div class="card">
+    <h2>Crawled Site Pages (<span id="crawled-count">0</span> Pages Analyzed)</h2>
+    <p>Pages automatically discovered via <code>sitemap.xml</code> and internal navigation links:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Crawled URL</th>
+          <th>Page Title</th>
+          <th>Top Page Keywords</th>
+        </tr>
+      </thead>
+      <tbody id="pages-table"></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Auto-Discovered Competitors &amp; Competitor Keywords</h2>
+    <p>Identified from top SERP results across your multi-page topics, with each competitor's top pages crawled for keyword gaps. Click any keyword pill to inspect live KD &amp; SERP overlap:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Competitor Domain</th>
+          <th>SERP Overlap Score</th>
+          <th>Competitor's Multi-Page Keywords</th>
+          <th>Keyword Gaps (Missing on Your Site)</th>
+        </tr>
+      </thead>
+      <tbody id="comp-table"></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Live Keyword Research, Difficulty &amp; SERP Overlap Estimator</h2>
+    <p>Click any keyword pill above or enter a seed term to estimate <strong>Keyword Difficulty (0–100)</strong> and <strong>SERP Intent Overlap</strong> in real time:</p>
+    <div class="controls">
+      <input type="text" id="live-kw-input" placeholder="e.g., best running shoes, ai automation tools..." />
+      <button onclick="runLiveKeywordSearch()">Analyze Keywords</button>
+    </div>
+    <div id="live-kw-status" class="meta-note"></div>
+
+    <div id="live-kw-table-wrap" style="display:none; margin-top: 1rem;">
+      <table>
+        <thead>
+          <tr>
+            <th>Keyword Variation</th>
+            <th>Est. Difficulty (KD)</th>
+            <th>SERP Overlap vs. Seed</th>
+            <th>Search Intent</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="live-kw-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Domain Authority Comparison (Open PageRank)</h2>
+    <table>
+      <thead><tr><th>Domain</th><th>PageRank (0–10)</th><th>Global Web Rank</th></tr></thead>
+      <tbody id="da-table"></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Backlink Gap Explorer (CrawlGraph)</h2>
+    <p>Switch between your domain and auto-discovered competitors to inspect referring pages and anchor texts:</p>
+    <div id="domain-tabs" class="tabs"></div>
+    <table>
+      <thead><tr><th>Referring Source</th><th>Anchor Text</th><th>Target URL</th></tr></thead>
+      <tbody id="backlink-table"></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Site-Wide Auto-Extracted Keywords &amp; SERP Positions</h2>
+    <table>
+      <thead><tr><th>Site-Wide Keyword</th><th>Current SERP Rank</th><th>Google Autocomplete Ideas</th></tr></thead>
+      <tbody id="kw-table"></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Multi-Page On-Page Technical Audit</h2>
+    <div id="audit-list"></div>
+  </div>
+
+  <script>
+    let globalBacklinksMap = {};
+
+    function fetchGoogleSuggestions(query) {
+      return new Promise((resolve) => {
+        const callbackName = 'jsonp_cb_' + Math.round(1000000 * Math.random());
+        const script = document.createElement('script');
+        const timer = setTimeout(() => {
+          delete window[callbackName];
+          if (script.parentNode) script.parentNode.removeChild(script);
+          resolve([]);
+        }, 5000);
+
+        window[callbackName] = function(data) {
+          clearTimeout(timer);
+          delete window[callbackName];
+          if (script.parentNode) script.parentNode.removeChild(script);
+          resolve(Array.isArray(data) && Array.isArray(data[1]) ? data[1] : []);
+        };
+
+        script.src = `https://suggestqueries.google.com/complete/search?client=firefox&q=${encodeURIComponent(query)}&callback=${callbackName}`;
+        script.onerror = () => {
+          clearTimeout(timer);
+          delete window[callbackName];
+          if (script.parentNode) script.parentNode.removeChild(script);
+          resolve([]);
+        };
+        document.body.appendChild(script);
+      });
+    }
+
+    async function fetchDdgSerpSignal(query) {
+      try {
+        const res = await fetch(`https://api.duckduckgo.com/?q=${encodeURIComponent(query)}&format=json&no_html=1&skip_disambig=1`);
+        if (!res.ok) return { hasEntity: false };
+        const data = await res.json();
+        const hasEntity = Boolean(data.AbstractURL || data.Heading || (data.Results && data.Results.length > 0));
+        return { hasEntity };
+      } catch (e) {
+        return { hasEntity: false };
+      }
+    }
+
+    function detectIntent(kw) {
+      const q = kw.toLowerCase();
+      if (/(buy|price|pricing|discount|coupon|deal|cheap|for sale|order)/.test(q)) return 'Transactional';
+      if (/(best|top|review|reviews|vs|versus|compare|comparison|alternative|alternatives)/.test(q)) return 'Commercial';
+      if (/(how|what|why|when|where|guide|tutorial|examples|tips|ideas)/.test(q)) return 'Informational';
+      return 'Mixed / Navigational';
+    }
+
+    function estimateDifficulty(kw, ddgSignal, suggestionRankIndex) {
+      const words = kw.trim().split(/\s+/).filter(Boolean);
+      const wordCount = words.length;
+      let kd = 68 - (wordCount - 1) * 11;
+      if (kd < 14) kd = 14;
+      if (ddgSignal && ddgSignal.hasEntity) kd += 18;
+      const intent = detectIntent(kw);
+      if (intent === 'Commercial' || intent === 'Transactional') kd += 9;
+      kd += Math.max(0, 6 - suggestionRankIndex);
+      kd = Math.min(96, Math.max(8, Math.round(kd)));
+
+      let label = 'Easy', cssClass = 'kd-easy';
+      if (kd >= 65) { label = 'Hard'; cssClass = 'kd-hard'; }
+      else if (kd >= 38) { label = 'Medium'; cssClass = 'kd-med'; }
+      return { score: kd, label, cssClass, intent };
+    }
+
+    function calculateSerpOverlap(seedKw, seedSuggestions, candidateKw, candidateSuggestions) {
+      if (seedKw.toLowerCase() === candidateKw.toLowerCase()) {
+        return { pct: 100, advice: 'Primary Target' };
+      }
+      const setA = new Set(seedSuggestions.map(s => s.toLowerCase()));
+      const setB = new Set(candidateSuggestions.map(s => s.toLowerCase()));
+      let intersection = 0;
+      setB.forEach(item => { if (setA.has(item)) intersection++; });
+      const union = new Set([...setA, ...setB]).size || 1;
+      const graphSim = intersection / union;
+
+      const stopWords = new Set(['the', 'a', 'an', 'for', 'to', 'in', 'of', 'and', 'with', 'on', 'is']);
+      const tokensA = new Set(seedKw.toLowerCase().split(/\s+/).filter(w => !stopWords.has(w)));
+      const tokensB = new Set(candidateKw.toLowerCase().split(/\s+/).filter(w => !stopWords.has(w)));
+      let tokenMatch = 0;
+      tokensB.forEach(t => { if (tokensA.has(t)) tokenMatch++; });
+      const tokenSim = tokenMatch / (Math.max(tokensA.size, tokensB.size) || 1);
+
+      const rawPct = Math.round((graphSim * 0.65 + tokenSim * 0.35) * 100);
+      const pct = Math.min(95, Math.max(10, rawPct));
+      return { pct, advice: pct >= 60 ? 'Same Page (Cluster)' : 'Separate Page' };
+    }
+
+    async function runLiveKeywordSearch(overrideQuery) {
+      const input = document.getElementById('live-kw-input');
+      const seedQuery = (overrideQuery || input.value).trim();
+      if (!seedQuery) return;
+      input.value = seedQuery;
+
+      const statusEl = document.getElementById('live-kw-status');
+      const tableWrap = document.getElementById('live-kw-table-wrap');
+      const tbody = document.getElementById('live-kw-tbody');
+
+      statusEl.innerText = `Analyzing SERP signals & autocomplete graph for "${seedQuery}"...`;
+      tableWrap.style.display = 'none';
+      tbody.innerHTML = '';
+
+      const [seedSuggestions, seedDdg] = await Promise.all([
+        fetchGoogleSuggestions(seedQuery),
+        fetchDdgSerpSignal(seedQuery)
+      ]);
+
+      const candidates = [seedQuery, ...seedSuggestions.filter(s => s.toLowerCase() !== seedQuery.toLowerCase()).slice(0, 8)];
+
+      const enriched = await Promise.all(
+        candidates.map(async (kw, idx) => {
+          const [subSugg, ddgSig] = idx === 0
+            ? [seedSuggestions, seedDdg]
+            : await Promise.all([fetchGoogleSuggestions(kw), fetchDdgSerpSignal(kw)]);
+          return {
+            kw,
+            kdInfo: estimateDifficulty(kw, ddgSig, idx),
+            overlapInfo: calculateSerpOverlap(seedQuery, seedSuggestions, kw, subSugg)
+          };
+        })
+      );
+
+      statusEl.innerText = `Showing ${enriched.length} keywords with live KD & SERP overlap estimates:`;
+      tableWrap.style.display = 'block';
+
+      enriched.forEach(({ kw, kdInfo, overlapInfo }) => {
+        const overlapBadgeClass = overlapInfo.pct >= 60 ? 'overlap-high' : 'overlap-mid';
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><strong>${kw}</strong></td>
+          <td><span class="${kdInfo.cssClass}">${kdInfo.score} / 100 (${kdInfo.label})</span></td>
+          <td><span class="${overlapBadgeClass}">${overlapInfo.pct}% — ${overlapInfo.advice}</span></td>
+          <td>${kdInfo.intent}</td>
+          <td><span class="kw-link" onclick="runLiveKeywordSearch('${kw.replace(/'/g, "\'")}')">Drill Down &rarr;</span></td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function inspectKeyword(kw) {
+      document.getElementById('live-kw-input').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      runLiveKeywordSearch(kw);
+    }
+
+    document.getElementById('live-kw-input').addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') runLiveKeywordSearch();
+    });
+
+    function renderBacklinksForDomain(domain) {
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.domain === domain);
+      });
+
+      const blBody = document.getElementById('backlink-table');
+      blBody.innerHTML = '';
+      const list = globalBacklinksMap[domain] || [];
+
+      if (list.length === 0) {
+        blBody.innerHTML = `<tr><td colspan="3">No backlink records found for ${domain}.</td></tr>`;
+        return;
+      }
+
+      list.forEach(item => {
+        if (item.error) {
+          blBody.innerHTML += `<tr><td colspan="3" class="error">${item.error}</td></tr>`;
+        } else {
+          const source = item.source_url || item.from_url || item.url || item.source || JSON.stringify(item);
+          const anchor = item.anchor_text || item.anchor || '—';
+          const target = item.target_url || item.to_url || item.target || domain;
+          blBody.innerHTML += `<tr>
+            <td><a href="${source}" target="_blank" rel="noopener">${source}</a></td>
+            <td>${anchor}</td>
+            <td>${target}</td>
+          </tr>`;
+        }
+      });
+    }
+
+    fetch('data.json')
+      .then(res => res.json())
+      .then(data => {
+        const pages = data.crawled_pages || [];
+        document.getElementById('updated').innerText = `Analyzed Site: ${data.target_url || data.domain} (${pages.length} pages crawled) | Last Updated: ${data.last_updated}`;
+        document.getElementById('crawled-count').innerText = pages.length;
+
+        const pagesBody = document.getElementById('pages-table');
+        if (pages.length === 0) {
+          pagesBody.innerHTML = `<tr><td colspan="3">No pages crawled yet — trigger the GitHub Action workflow with your target URL.</td></tr>`;
+        } else {
+          pages.forEach(p => {
+            const pKws = (p.top_keywords || []).map(k =>
+              `<span class="kw-pill" onclick="inspectKeyword('${k.replace(/'/g, "\'")}')">${k}</span>`
+            ).join('') || '—';
+            pagesBody.innerHTML += `<tr>
+              <td><a href="${p.url}" target="_blank" rel="noopener">${p.url}</a></td>
+              <td>${p.title || ''}</td>
+              <td>${pKws}</td>
+            </tr>`;
+          });
+        }
+
+        const compBody = document.getElementById('comp-table');
+        const profiles = data.competitor_profiles || [];
+        if (profiles.length === 0) {
+          compBody.innerHTML = `<tr><td colspan="4">No competitors discovered yet — run the GitHub Action workflow with your target URL.</td></tr>`;
+        } else {
+          profiles.forEach(cp => {
+            const allKws = (cp.extracted_keywords || []).map(k =>
+              `<span class="kw-pill" onclick="inspectKeyword('${k.replace(/'/g, "\'")}')">${k}</span>`
+            ).join('') || '—';
+            const gapKws = (cp.keyword_gaps || []).map(k =>
+              `<span class="gap-pill" onclick="inspectKeyword('${k.replace(/'/g, "\'")}')">+ ${k}</span>`
+            ).join('') || '—';
+            compBody.innerHTML += `<tr>
+              <td><strong>${cp.domain}</strong><br><span class="meta-note">${cp.title || ''} (${cp.pages_crawled || 1} pages crawled)</span></td>
+              <td><span class="badge">${cp.overlap_score} pts</span></td>
+              <td>${allKws}</td>
+              <td>${gapKws}</td>
+            </tr>`;
+          });
+        }
+
+        const daBody = document.getElementById('da-table');
+        (data.authority || []).forEach(item => {
+          const formattedRank = isNaN(Number(item.global_rank)) ? item.global_rank : `#${Number(item.global_rank).toLocaleString()}`;
+          daBody.innerHTML += `<tr>
+            <td><strong>${item.domain}${item.domain === data.domain ? ' (You)' : ''}</strong></td>
+            <td><span class="score">${item.score} / 10</span></td>
+            <td>${formattedRank}</td>
+          </tr>`;
+        });
+
+        globalBacklinksMap = data.backlinks_by_domain || {};
+        const domains = Object.keys(globalBacklinksMap);
+        const tabsContainer = document.getElementById('domain-tabs');
+
+        domains.forEach((dom, idx) => {
+          const btn = document.createElement('button');
+          btn.className = 'tab-btn' + (idx === 0 ? ' active' : '');
+          btn.dataset.domain = dom;
+          btn.innerText = dom === data.domain ? `${dom} (You)` : dom;
+          btn.onclick = () => renderBacklinksForDomain(dom);
+          tabsContainer.appendChild(btn);
+        });
+
+        if (domains.length > 0) renderBacklinksForDomain(domains[0]);
+
+        const kwBody = document.getElementById('kw-table');
+        (data.keywords || []).forEach(item => {
+          kwBody.innerHTML += `<tr>
+            <td><span class="kw-link" onclick="inspectKeyword('${item.keyword.replace(/'/g, "\'")}')">${item.keyword}</span></td>
+            <td><span class="badge">${item.rank}</span></td>
+            <td>${(item.related_ideas || []).join(', ')}</td>
+          </tr>`;
+        });
+
+        const auditDiv = document.getElementById('audit-list');
+        (data.audits || []).forEach(a => {
+          if (a.error) {
+            auditDiv.innerHTML += `<p class="error"><strong>${a.url}:</strong> ${a.error}</p><hr>`;
+          } else {
+            auditDiv.innerHTML += `
+              <p><strong>URL:</strong> ${a.url} (Status: ${a.status})</p>
+              <ul>
+                <li><strong>Title (${a.title_length} chars):</strong> ${a.title}</li>
+                <li><strong>Meta Description:</strong> ${a.meta_description}</li>
+                <li><strong>H1 Tags Count:</strong> ${a.h1_count}</li>
+                <li><strong>Images Missing Alt:</strong> ${a.images_without_alt}</li>
+                <li><strong>Internal Links Found:</strong> ${a.internal_links_found ?? 'N/A'}</li>
+              </ul><hr>`;
+          }
+        });
+      })
+      .catch(() => {
+        document.getElementById('updated').innerText = 'data.json not generated yet — run the GitHub Action workflow first.';
+      });
+  </script>
+</body>
+</html>

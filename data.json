@@ -1,0 +1,24 @@
+{
+  "last_updated": "Not run yet \u2014 trigger GitHub Action with a URL",
+  "target_url": "https://example.com",
+  "domain": "example.com",
+  "crawled_pages": [],
+  "discovered_competitors": [],
+  "competitor_profiles": [],
+  "authority": [
+    {
+      "domain": "example.com",
+      "score": "Pending",
+      "global_rank": "N/A"
+    }
+  ],
+  "backlinks_by_domain": {
+    "example.com": [
+      {
+        "error": "Run the Auto SEO Discovery & Tracker workflow in GitHub Actions with your target URL."
+      }
+    ]
+  },
+  "keywords": [],
+  "audits": []
+}
