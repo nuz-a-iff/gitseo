@@ -13,7 +13,7 @@ from bs4 import BeautifulSoup
 # ==============================================================================
 # SINGLE-URL CONFIGURATION
 # ==============================================================================
-DEFAULT_TARGET_URL = "https://example.com"
+DEFAULT_TARGET_URL = "https://kraken.com"
 MAX_SITE_PAGES = 8
 
 OPR_API_KEY = os.environ.get("OPR_API_KEY", "")
