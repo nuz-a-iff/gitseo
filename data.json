@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 00:22 UTC",
+  "last_updated": "2026-12-18 00:29 UTC",
   "target_url": "https://coinplayhub.bet",
   "domain": "coinplayhub.bet",
   "crawled_pages": [
@@ -41,16 +41,6 @@
         "at live",
         "to bitcoin",
         "satoshi converter"
-      ]
-    },
-    {
-      "url": "https://coinplayhub.bet/tools/bitcoin-to-gbp",
-      "title": "Bitcoin to GBP: Live BTC to Pounds Converter | CoinPlayHub",
-      "top_keywords": [
-        "bitcoin to",
-        "to gbp",
-        "btc to",
-        "at live"
       ]
     },
     {
@@ -108,8 +98,8 @@
       "related_ideas": [
         "at live.com",
         "at live email",
-        "at live email login",
         "atp live rankings",
+        "at live email login",
         "at live login"
       ]
     },
@@ -169,17 +159,6 @@
       ]
     },
     {
-      "keyword": "eth to",
-      "rank": "Not in Top 15",
-      "related_ideas": [
-        "eth to usd",
-        "eth to btc",
-        "eth to usdt",
-        "eth to usd converter",
-        "eth today"
-      ]
-    },
-    {
       "keyword": "to usd",
       "rank": "Not in Top 15",
       "related_ideas": [
@@ -191,25 +170,36 @@
       ]
     },
     {
-      "keyword": "back at",
+      "keyword": "to swiss",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "back at the barnyard",
-        "back atcha",
-        "back at the barnyard movie",
-        "back at the barnyard cast",
-        "back at one lyrics"
+        "to swiss meaning",
+        "to swiss franc",
+        "to swiss cottage",
+        "to swiss cheese",
+        "to swiss butter"
       ]
     },
     {
-      "keyword": "live btc",
+      "keyword": "eth to",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "live btc price",
-        "live btc chart",
-        "live btc",
-        "live btc tracker",
-        "live btc price chart"
+        "eth to usd",
+        "eth to btc",
+        "eth to usdt",
+        "eth to usd converter",
+        "eth today"
+      ]
+    },
+    {
+      "keyword": "to australian",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "to australian shepherd",
+        "to australian dollar",
+        "to australian dollar exchange rate",
+        "to australian embassy",
+        "to australian universities"
       ]
     }
   ],
@@ -256,13 +246,7 @@
     },
     {
       "url": "https://coinplayhub.bet/tools/bitcoin-to-gbp",
-      "status": 200,
-      "title": "Bitcoin to GBP: Live BTC to Pounds Converter | CoinPlayHub",
-      "title_length": 58,
-      "meta_description": "Convert Bitcoin, Satoshis, USDT and ETH to British pounds (GBP) and back at live CoinGecko prices. See how many sats \u00a31 buys. Free, instant, no sign-up.",
-      "h1_count": 1,
-      "images_without_alt": 0,
-      "internal_links_found": 21
+      "error": "HTTPSConnectionPool(host='coinplayhub.bet', port=443): Read timed out. (read timeout=12)"
     },
     {
       "url": "https://coinplayhub.bet/tools/bitcoin-to-aud",
