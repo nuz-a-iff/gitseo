@@ -1,0 +1,44 @@
+name: Auto SEO Discovery & Tracker
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      target_url:
+        description: 'Target Website URL (leave blank to use DEFAULT_TARGET_URL in seo_engine.py)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  run-seo-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Run Auto SEO Engine
+        env:
+          OPR_API_KEY: ${{ secrets.OPR_API_KEY }}
+          CRAWLGRAPH_API_KEY: ${{ secrets.CRAWLGRAPH_API_KEY }}
+          INPUT_TARGET_URL: ${{ github.event.inputs.target_url }}
+        run: python seo_engine.py
+
+      - name: Commit updated data
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data.json
+          git commit -m "Update Multi-Page Auto SEO Discovery data" || exit 0
+          git push
