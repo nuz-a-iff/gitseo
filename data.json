@@ -1,24 +1,298 @@
 {
-  "last_updated": "Not run yet \u2014 trigger GitHub Action with a URL",
-  "target_url": "https://example.com",
-  "domain": "example.com",
-  "crawled_pages": [],
-  "discovered_competitors": [],
-  "competitor_profiles": [],
-  "authority": [
+  "last_updated": "2026-12-18 00:12 UTC",
+  "target_url": "https://coinplayhub.bet",
+  "domain": "coinplayhub.bet",
+  "crawled_pages": [
     {
-      "domain": "example.com",
-      "score": "Pending",
-      "global_rank": "N/A"
+      "url": "https://coinplayhub.bet",
+      "title": "Free Crypto Calculator & Converter Tools | CoinPlayHub",
+      "top_keywords": [
+        "crypto calculator",
+        "calculator converter",
+        "converter tools",
+        "calculator tools"
+      ]
+    },
+    {
+      "url": "https://coinplayhub.bet/tools",
+      "title": "Crypto Calculators: Profit, Tax & Mining | CoinPlayHub",
+      "top_keywords": [
+        "crypto calculators",
+        "at live",
+        "live prices",
+        "tax mining"
+      ]
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/crypto-prices",
+      "title": "Live Crypto Prices: BTC, ETH, USDT Rates | CoinPlayHub",
+      "top_keywords": [
+        "crypto prices",
+        "live crypto",
+        "exchange rates",
+        "prices exchange"
+      ]
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/sats-converter",
+      "title": "Satoshi Converter: SATS to BTC, USD, EUR | CoinPlayHub",
+      "top_keywords": [
+        "live prices",
+        "at live",
+        "to bitcoin",
+        "satoshi converter"
+      ]
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/bitcoin-to-gbp",
+      "title": "Bitcoin to GBP: Live BTC to Pounds Converter | CoinPlayHub",
+      "top_keywords": [
+        "bitcoin to",
+        "to gbp",
+        "btc to",
+        "at live"
+      ]
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/bitcoin-to-aud",
+      "title": "Bitcoin to AUD: Live BTC to Australian Dollar | CoinPlayHub",
+      "top_keywords": [
+        "to australian",
+        "bitcoin to",
+        "to aud",
+        "btc to"
+      ]
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/bitcoin-to-usd",
+      "title": "Bitcoin to USD: Live BTC to Dollar Converter | CoinPlayHub",
+      "top_keywords": [
+        "to usd",
+        "bitcoin to",
+        "btc to",
+        "at live"
+      ]
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/bitcoin-to-chf",
+      "title": "Bitcoin to CHF: Live BTC to Swiss Franc | CoinPlayHub",
+      "top_keywords": [
+        "to swiss",
+        "bitcoin to",
+        "to chf",
+        "btc to"
+      ]
     }
   ],
+  "discovered_competitors": [],
+  "competitor_profiles": [],
+  "authority": [],
   "backlinks_by_domain": {
-    "example.com": [
+    "coinplayhub.bet": [
       {
-        "error": "Run the Auto SEO Discovery & Tracker workflow in GitHub Actions with your target URL."
+        "domain": "coinplayhub.bet",
+        "release_id": "cc-main-2026-jul-aug-sep",
+        "release_label": "Jul-Sep 2026",
+        "total_linking_domains": 0,
+        "returned": 0,
+        "cg_authority": null,
+        "cg_rank": null,
+        "results": []
       }
     ]
   },
-  "keywords": [],
-  "audits": []
+  "keywords": [
+    {
+      "keyword": "at live",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "at live.com",
+        "at live email",
+        "atp live rankings",
+        "at live email login",
+        "at live login"
+      ]
+    },
+    {
+      "keyword": "live prices",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "live prices of gold and silver",
+        "live prices of gold",
+        "live prices of silver",
+        "live prices",
+        "live prices comed"
+      ]
+    },
+    {
+      "keyword": "bitcoin to",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "bitcoin today",
+        "bitcoin to usd",
+        "bitcoin today price",
+        "bitcoin to dollar",
+        "bitcoin to usd converter"
+      ]
+    },
+    {
+      "keyword": "btc to",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "btc to usd",
+        "btc today",
+        "btc to usd converter",
+        "btc to usdt",
+        "btc to dollar"
+      ]
+    },
+    {
+      "keyword": "sats usdt",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "sats usdt",
+        "sats usdt price prediction",
+        "sats usdt tradingview",
+        "sats usdt binance",
+        "sats usdt price"
+      ]
+    },
+    {
+      "keyword": "usdt to",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "usdt to usd",
+        "usdt to inr",
+        "usdt to pkr",
+        "usdt to btc",
+        "usdt to naira"
+      ]
+    },
+    {
+      "keyword": "eth to",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "eth to usd",
+        "eth to btc",
+        "eth to usdt",
+        "eth to usd converter",
+        "eth today"
+      ]
+    },
+    {
+      "keyword": "to usd",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "to usd",
+        "to usd calculator",
+        "to usd converter",
+        "to usd exchange rate",
+        "to usd to cad"
+      ]
+    },
+    {
+      "keyword": "back at",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "back at the barnyard",
+        "back at one lyrics",
+        "back at the barnyard movie",
+        "back at one",
+        "back at the barnyard cast"
+      ]
+    },
+    {
+      "keyword": "live btc",
+      "rank": "Not in Top 15",
+      "related_ideas": [
+        "live btc price",
+        "live btc chart",
+        "live btc",
+        "live btc tracker",
+        "live btc price chart"
+      ]
+    }
+  ],
+  "audits": [
+    {
+      "url": "https://coinplayhub.bet",
+      "status": 200,
+      "title": "Free Crypto Calculator & Converter Tools | CoinPlayHub",
+      "title_length": 54,
+      "meta_description": "53 free crypto calculator tools: profit, tax, market cap, mining, staking and DCA calculators plus a live crypto converter to USD. Free, no sign-up.",
+      "h1_count": 1,
+      "images_without_alt": 0,
+      "internal_links_found": 36
+    },
+    {
+      "url": "https://coinplayhub.bet/tools",
+      "status": 200,
+      "title": "Crypto Calculators: Profit, Tax & Mining | CoinPlayHub",
+      "title_length": 54,
+      "meta_description": "All 53 free crypto calculators by category: profit, tax, market cap, mining, staking, DCA, converters, betting maths and wallet safety checks. Free.",
+      "h1_count": 1,
+      "images_without_alt": 0,
+      "internal_links_found": 63
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/crypto-prices",
+      "status": 200,
+      "title": "Live Crypto Prices: BTC, ETH, USDT Rates | CoinPlayHub",
+      "title_length": 54,
+      "meta_description": "Live crypto prices and exchange rates for Bitcoin, Ethereum, USDT, Solana, TRON, Litecoin and Dogecoin in USD, EUR, GBP, AUD, CHF, BRL and PKR. Free.",
+      "h1_count": 1,
+      "images_without_alt": 0,
+      "internal_links_found": 21
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/sats-converter",
+      "status": 200,
+      "title": "Satoshi Converter: SATS to BTC, USD, EUR | CoinPlayHub",
+      "title_length": 54,
+      "meta_description": "Convert Satoshis to Bitcoin, USD, EUR, GBP, AUD, CHF, BRL or PKR and back at live prices. Type in any field and the others update instantly. Free.",
+      "h1_count": 1,
+      "images_without_alt": 0,
+      "internal_links_found": 29
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/bitcoin-to-gbp",
+      "status": 200,
+      "title": "Bitcoin to GBP: Live BTC to Pounds Converter | CoinPlayHub",
+      "title_length": 58,
+      "meta_description": "Convert Bitcoin, Satoshis, USDT and ETH to British pounds (GBP) and back at live CoinGecko prices. See how many sats \u00a31 buys. Free, instant, no sign-up.",
+      "h1_count": 1,
+      "images_without_alt": 0,
+      "internal_links_found": 21
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/bitcoin-to-aud",
+      "status": 200,
+      "title": "Bitcoin to AUD: Live BTC to Australian Dollar | CoinPlayHub",
+      "title_length": 59,
+      "meta_description": "Convert Bitcoin, Satoshis, USDT and ETH to Australian dollars (AUD) and back at live CoinGecko prices. See how many sats A$1 buys. Free and instant.",
+      "h1_count": 1,
+      "images_without_alt": 0,
+      "internal_links_found": 21
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/bitcoin-to-usd",
+      "status": 200,
+      "title": "Bitcoin to USD: Live BTC to Dollar Converter | CoinPlayHub",
+      "title_length": 58,
+      "meta_description": "Convert Bitcoin, Satoshis, USDT and ETH to US dollars (USD) and back at live CoinGecko prices. See how many sats $1 buys. Free, instant, no sign-up.",
+      "h1_count": 1,
+      "images_without_alt": 0,
+      "internal_links_found": 21
+    },
+    {
+      "url": "https://coinplayhub.bet/tools/bitcoin-to-chf",
+      "status": 200,
+      "title": "Bitcoin to CHF: Live BTC to Swiss Franc | CoinPlayHub",
+      "title_length": 53,
+      "meta_description": "Convert Bitcoin, Satoshis, USDT and ETH to Swiss francs (CHF) and back at live CoinGecko prices. See how many sats CHF 1 buys. Free, instant, no sign-up.",
+      "h1_count": 1,
+      "images_without_alt": 0,
+      "internal_links_found": 22
+    }
+  ]
 }
