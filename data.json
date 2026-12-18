@@ -1,282 +1,748 @@
 {
-  "last_updated": "2026-12-18 00:29 UTC",
-  "target_url": "https://coinplayhub.bet",
-  "domain": "coinplayhub.bet",
+  "last_updated": "2026-12-18 00:57 UTC",
+  "target_url": "https://kraken.com",
+  "domain": "kraken.com",
   "crawled_pages": [
     {
-      "url": "https://coinplayhub.bet",
-      "title": "Free Crypto Calculator & Converter Tools | CoinPlayHub",
+      "url": "https://kraken.com",
+      "title": "Kraken | Own the Power of Your Money \u2014 Crypto, Stocks & more",
       "top_keywords": [
-        "crypto calculator",
-        "calculator converter",
-        "converter tools",
-        "calculator tools"
+        "own power",
+        "power of",
+        "of money",
+        "trade crypto"
       ]
     },
     {
-      "url": "https://coinplayhub.bet/tools",
-      "title": "Crypto Calculators: Profit, Tax & Mining | CoinPlayHub",
+      "url": "https://www.kraken.com/prices/spot",
+      "title": "Crypto Spot Prices \u2013 Live Exchange Rates for 300+ Assets | Kraken",
       "top_keywords": [
-        "crypto calculators",
-        "at live",
-        "live prices",
-        "tax mining"
-      ]
-    },
-    {
-      "url": "https://coinplayhub.bet/tools/crypto-prices",
-      "title": "Live Crypto Prices: BTC, ETH, USDT Rates | CoinPlayHub",
-      "top_keywords": [
-        "crypto prices",
-        "live crypto",
+        "crypto spot",
+        "spot prices",
         "exchange rates",
-        "prices exchange"
+        "live exchange"
       ]
     },
     {
-      "url": "https://coinplayhub.bet/tools/sats-converter",
-      "title": "Satoshi Converter: SATS to BTC, USD, EUR | CoinPlayHub",
+      "url": "https://www.kraken.com/prices/margin",
+      "title": "Crypto Margin Assets \u2013 Leverage Rates, Limits & Eligible Coins | Kraken",
       "top_keywords": [
-        "live prices",
-        "at live",
-        "to bitcoin",
-        "satoshi converter"
+        "crypto margin",
+        "leverage rates",
+        "margin assets",
+        "limits eligible"
       ]
     },
     {
-      "url": "https://coinplayhub.bet/tools/bitcoin-to-aud",
-      "title": "Bitcoin to AUD: Live BTC to Australian Dollar | CoinPlayHub",
+      "url": "https://www.kraken.com/prices/stocks",
+      "title": "Stock & ETF Prices Today \u2013 Live US Equity Quotes | Kraken",
       "top_keywords": [
-        "to australian",
-        "bitcoin to",
-        "to aud",
-        "btc to"
+        "stock etf",
+        "etf prices",
+        "us equity",
+        "equity quotes"
       ]
     },
     {
-      "url": "https://coinplayhub.bet/tools/bitcoin-to-usd",
-      "title": "Bitcoin to USD: Live BTC to Dollar Converter | CoinPlayHub",
+      "url": "https://www.kraken.com/prices/futures",
+      "title": "Crypto Futures Prices \u2013 Perpetual Rates & Funding Data | Kraken",
       "top_keywords": [
-        "to usd",
-        "bitcoin to",
-        "btc to",
-        "at live"
+        "crypto futures",
+        "futures prices",
+        "rates funding",
+        "funding data"
       ]
     },
     {
-      "url": "https://coinplayhub.bet/tools/bitcoin-to-chf",
-      "title": "Bitcoin to CHF: Live BTC to Swiss Franc | CoinPlayHub",
+      "url": "https://www.kraken.com/prices/xstocks",
+      "title": "Tokenized Stock Prices \u2013 24/7 Live Equity Token Rates | Kraken",
       "top_keywords": [
-        "to swiss",
-        "bitcoin to",
-        "to chf",
-        "btc to"
+        "tokenized stock",
+        "stock prices",
+        "live equity",
+        "equity token"
+      ]
+    },
+    {
+      "url": "https://www.kraken.com/es/prices/spot",
+      "title": "Crypto Spot Prices \u2013 Live Exchange Rates for 300+ Assets | Kraken",
+      "top_keywords": [
+        "crypto spot",
+        "spot prices",
+        "exchange rates",
+        "live exchange"
+      ]
+    },
+    {
+      "url": "https://www.kraken.com/de/prices/spot",
+      "title": "Crypto Spot Prices \u2013 Live Exchange Rates for 300+ Assets | Kraken",
+      "top_keywords": [
+        "crypto spot",
+        "spot prices",
+        "exchange rates",
+        "live exchange"
       ]
     }
   ],
-  "discovered_competitors": [],
-  "competitor_profiles": [],
+  "discovered_competitors": [
+    "x-rates.com",
+    "bankrate.com",
+    "apmex.com",
+    "xe.com"
+  ],
+  "competitor_profiles": [
+    {
+      "domain": "x-rates.com",
+      "title": "Exchange Rates - X-Rates",
+      "pages_crawled": 4,
+      "overlap_score": 34,
+      "extracted_keywords": [
+        "personal data",
+        "exchange rates",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list",
+        "data protection"
+      ],
+      "keyword_gaps": [
+        "personal data",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list"
+      ]
+    },
+    {
+      "domain": "bankrate.com",
+      "title": "Bankrate \u2014 Compare Mortgage Rates & Financial Products",
+      "pages_crawled": 4,
+      "overlap_score": 28,
+      "extracted_keywords": [
+        "compare mortgage",
+        "guidance compare",
+        "aj dellinger",
+        "adam auriemma",
+        "cd rates",
+        "mortgage rates",
+        "savings accounts",
+        "compare rates"
+      ],
+      "keyword_gaps": [
+        "compare mortgage",
+        "guidance compare",
+        "aj dellinger",
+        "adam auriemma",
+        "cd rates",
+        "mortgage rates"
+      ]
+    },
+    {
+      "domain": "apmex.com",
+      "title": "Precious Metals Dealer | Buy Gold and Silver | APMEX",
+      "pages_crawled": 4,
+      "overlap_score": 26,
+      "extracted_keywords": [
+        "spot price",
+        "of gold",
+        "gold spot",
+        "gold maple",
+        "oz gold",
+        "maple leaf",
+        "precious metals",
+        "price of"
+      ],
+      "keyword_gaps": [
+        "spot price",
+        "of gold",
+        "gold spot",
+        "gold maple",
+        "oz gold",
+        "maple leaf"
+      ]
+    },
+    {
+      "domain": "xe.com",
+      "title": "Xe: Currency Exchange Rates and International Money Transfers",
+      "pages_crawled": 4,
+      "overlap_score": 26,
+      "extracted_keywords": [
+        "international money",
+        "money transfers",
+        "exchange rates",
+        "currency exchange",
+        "rates international",
+        "transfer documents",
+        "to countries",
+        "send money"
+      ],
+      "keyword_gaps": [
+        "international money",
+        "money transfers",
+        "currency exchange",
+        "rates international",
+        "transfer documents",
+        "to countries"
+      ]
+    }
+  ],
   "authority": [],
   "backlinks_by_domain": {
-    "coinplayhub.bet": [
+    "kraken.com": [
       {
-        "domain": "coinplayhub.bet",
-        "release_id": "cc-main-2026-jul-aug-sep",
-        "release_label": "Jul-Sep 2026",
-        "total_linking_domains": 0,
-        "returned": 0,
-        "cg_authority": null,
-        "cg_rank": null,
-        "results": []
+        "linking_domain": "google.com",
+        "num_hosts": 18924,
+        "tld": "com",
+        "cg_authority": 94,
+        "cg_rank": 2
+      },
+      {
+        "linking_domain": "apple.com",
+        "num_hosts": 3287,
+        "tld": "com",
+        "cg_authority": 86,
+        "cg_rank": 19
+      },
+      {
+        "linking_domain": "wikipedia.org",
+        "num_hosts": 2050,
+        "tld": "org",
+        "cg_authority": 86,
+        "cg_rank": 35
+      },
+      {
+        "linking_domain": "microsoft.com",
+        "num_hosts": 2567,
+        "tld": "com",
+        "cg_authority": 84,
+        "cg_rank": 28
+      },
+      {
+        "linking_domain": "wordpress.org",
+        "num_hosts": 1370,
+        "tld": "org",
+        "cg_authority": 84,
+        "cg_rank": 15
+      },
+      {
+        "linking_domain": "github.com",
+        "num_hosts": 5953,
+        "tld": "com",
+        "cg_authority": 83,
+        "cg_rank": 21
+      },
+      {
+        "linking_domain": "amazonaws.com",
+        "num_hosts": 182758,
+        "tld": "com",
+        "cg_authority": 81,
+        "cg_rank": 48
+      },
+      {
+        "linking_domain": "cloudfront.net",
+        "num_hosts": 88154,
+        "tld": "net",
+        "cg_authority": 81,
+        "cg_rank": 38
+      },
+      {
+        "linking_domain": "blogspot.com",
+        "num_hosts": 4045210,
+        "tld": "com",
+        "cg_authority": 80,
+        "cg_rank": 106
+      },
+      {
+        "linking_domain": "github.io",
+        "num_hosts": 317964,
+        "tld": "io",
+        "cg_authority": 80,
+        "cg_rank": 78
+      }
+    ],
+    "x-rates.com": [
+      {
+        "linking_domain": "wikipedia.org",
+        "num_hosts": 2050,
+        "tld": "org",
+        "cg_authority": 86,
+        "cg_rank": 35
+      },
+      {
+        "linking_domain": "blogspot.com",
+        "num_hosts": 4045210,
+        "tld": "com",
+        "cg_authority": 80,
+        "cg_rank": 106
+      },
+      {
+        "linking_domain": "github.io",
+        "num_hosts": 317964,
+        "tld": "io",
+        "cg_authority": 80,
+        "cg_rank": 78
+      },
+      {
+        "linking_domain": "w3.org",
+        "num_hosts": 126,
+        "tld": "org",
+        "cg_authority": 80,
+        "cg_rank": 72
+      },
+      {
+        "linking_domain": "wikimedia.org",
+        "num_hosts": 1045,
+        "tld": "org",
+        "cg_authority": 77,
+        "cg_rank": 224
+      },
+      {
+        "linking_domain": "weebly.com",
+        "num_hosts": 519145,
+        "tld": "com",
+        "cg_authority": 76,
+        "cg_rank": 112
+      },
+      {
+        "linking_domain": "readthedocs.io",
+        "num_hosts": 24797,
+        "tld": "io",
+        "cg_authority": 73,
+        "cg_rank": 442
+      },
+      {
+        "linking_domain": "ucdavis.edu",
+        "num_hosts": 4108,
+        "tld": "edu",
+        "cg_authority": 69,
+        "cg_rank": 1730
+      },
+      {
+        "linking_domain": "columbia.edu",
+        "num_hosts": 3408,
+        "tld": "edu",
+        "cg_authority": 68,
+        "cg_rank": 132
+      },
+      {
+        "linking_domain": "zoho.com",
+        "num_hosts": 1155,
+        "tld": "com",
+        "cg_authority": 67,
+        "cg_rank": 577
+      }
+    ],
+    "bankrate.com": [
+      {
+        "linking_domain": "google.com",
+        "num_hosts": 18924,
+        "tld": "com",
+        "cg_authority": 94,
+        "cg_rank": 2
+      },
+      {
+        "linking_domain": "wikipedia.org",
+        "num_hosts": 2050,
+        "tld": "org",
+        "cg_authority": 86,
+        "cg_rank": 35
+      },
+      {
+        "linking_domain": "amazon.com",
+        "num_hosts": 1114,
+        "tld": "com",
+        "cg_authority": 83,
+        "cg_rank": 46
+      },
+      {
+        "linking_domain": "amazonaws.com",
+        "num_hosts": 182758,
+        "tld": "com",
+        "cg_authority": 81,
+        "cg_rank": 48
+      },
+      {
+        "linking_domain": "cloudfront.net",
+        "num_hosts": 88154,
+        "tld": "net",
+        "cg_authority": 81,
+        "cg_rank": 38
+      },
+      {
+        "linking_domain": "googleusercontent.com",
+        "num_hosts": 15962,
+        "tld": "com",
+        "cg_authority": 81,
+        "cg_rank": 64
+      },
+      {
+        "linking_domain": "mozilla.org",
+        "num_hosts": 1159,
+        "tld": "org",
+        "cg_authority": 81,
+        "cg_rank": 61
+      },
+      {
+        "linking_domain": "blogspot.com",
+        "num_hosts": 4045210,
+        "tld": "com",
+        "cg_authority": 80,
+        "cg_rank": 106
+      },
+      {
+        "linking_domain": "github.io",
+        "num_hosts": 317964,
+        "tld": "io",
+        "cg_authority": 80,
+        "cg_rank": 78
+      },
+      {
+        "linking_domain": "adobe.com",
+        "num_hosts": 2010,
+        "tld": "com",
+        "cg_authority": 80,
+        "cg_rank": 36
+      }
+    ],
+    "apmex.com": [
+      {
+        "linking_domain": "google.com",
+        "num_hosts": 18924,
+        "tld": "com",
+        "cg_authority": 94,
+        "cg_rank": 2
+      },
+      {
+        "linking_domain": "wikipedia.org",
+        "num_hosts": 2050,
+        "tld": "org",
+        "cg_authority": 86,
+        "cg_rank": 35
+      },
+      {
+        "linking_domain": "github.com",
+        "num_hosts": 5953,
+        "tld": "com",
+        "cg_authority": 83,
+        "cg_rank": 21
+      },
+      {
+        "linking_domain": "amazonaws.com",
+        "num_hosts": 182758,
+        "tld": "com",
+        "cg_authority": 81,
+        "cg_rank": 48
+      },
+      {
+        "linking_domain": "blogspot.com",
+        "num_hosts": 4045210,
+        "tld": "com",
+        "cg_authority": 80,
+        "cg_rank": 106
+      },
+      {
+        "linking_domain": "github.io",
+        "num_hosts": 317964,
+        "tld": "io",
+        "cg_authority": 80,
+        "cg_rank": 78
+      },
+      {
+        "linking_domain": "medium.com",
+        "num_hosts": 112437,
+        "tld": "com",
+        "cg_authority": 79,
+        "cg_rank": 117
+      },
+      {
+        "linking_domain": "weebly.com",
+        "num_hosts": 519145,
+        "tld": "com",
+        "cg_authority": 76,
+        "cg_rank": 112
+      },
+      {
+        "linking_domain": "substack.com",
+        "num_hosts": 251926,
+        "tld": "com",
+        "cg_authority": 75,
+        "cg_rank": 263
+      },
+      {
+        "linking_domain": "vice.com",
+        "num_hosts": 210,
+        "tld": "com",
+        "cg_authority": 73,
+        "cg_rank": 912
+      }
+    ],
+    "xe.com": [
+      {
+        "linking_domain": "google.com",
+        "num_hosts": 18924,
+        "tld": "com",
+        "cg_authority": 94,
+        "cg_rank": 2
+      },
+      {
+        "linking_domain": "apple.com",
+        "num_hosts": 3287,
+        "tld": "com",
+        "cg_authority": 86,
+        "cg_rank": 19
+      },
+      {
+        "linking_domain": "wikipedia.org",
+        "num_hosts": 2050,
+        "tld": "org",
+        "cg_authority": 86,
+        "cg_rank": 35
+      },
+      {
+        "linking_domain": "pinterest.com",
+        "num_hosts": 308,
+        "tld": "com",
+        "cg_authority": 86,
+        "cg_rank": 23
+      },
+      {
+        "linking_domain": "github.com",
+        "num_hosts": 5953,
+        "tld": "com",
+        "cg_authority": 83,
+        "cg_rank": 21
+      },
+      {
+        "linking_domain": "europa.eu",
+        "num_hosts": 3648,
+        "tld": "eu",
+        "cg_authority": 82,
+        "cg_rank": 51
+      },
+      {
+        "linking_domain": "amazonaws.com",
+        "num_hosts": 182758,
+        "tld": "com",
+        "cg_authority": 81,
+        "cg_rank": 48
+      },
+      {
+        "linking_domain": "cloudfront.net",
+        "num_hosts": 88154,
+        "tld": "net",
+        "cg_authority": 81,
+        "cg_rank": 38
+      },
+      {
+        "linking_domain": "googleusercontent.com",
+        "num_hosts": 15962,
+        "tld": "com",
+        "cg_authority": 81,
+        "cg_rank": 64
+      },
+      {
+        "linking_domain": "blogspot.com",
+        "num_hosts": 4045210,
+        "tld": "com",
+        "cg_authority": 80,
+        "cg_rank": 106
       }
     ]
   },
   "keywords": [
     {
-      "keyword": "at live",
+      "keyword": "crypto spot",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "at live.com",
-        "at live email",
-        "atp live rankings",
-        "at live email login",
-        "at live login"
+        "crypto spot trading",
+        "crypto spot",
+        "crypto spot prices",
+        "crypto spot etfs",
+        "crypto spot etf list"
       ]
     },
     {
-      "keyword": "live prices",
+      "keyword": "spot prices",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "live prices of gold and silver",
-        "live prices of gold",
-        "live prices of silver",
-        "live prices",
-        "live prices comed"
+        "spot prices for gold and silver",
+        "spot prices",
+        "spot prices silver",
+        "spot prices for gold and silver today",
+        "spot prices of gold"
       ]
     },
     {
-      "keyword": "bitcoin to",
+      "keyword": "exchange rates",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "bitcoin today",
-        "bitcoin to usd",
-        "bitcoin today price",
-        "bitcoin to dollar",
-        "bitcoin to usd converter"
+        "exchange rates",
+        "exchange rates today",
+        "exchange rates euro to dollar",
+        "exchange rates currency converter",
+        "exchange rates pounds to dollars"
       ]
     },
     {
-      "keyword": "btc to",
+      "keyword": "live exchange",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "btc to usd",
-        "btc today",
-        "btc to usd converter",
-        "btc to usdt",
-        "btc to dollar"
+        "live exchange rates",
+        "live exchange",
+        "live exchange rates today",
+        "live exchange jobs",
+        "live exchange rates oanda"
       ]
     },
     {
-      "keyword": "sats usdt",
+      "keyword": "rates assets",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "sats usdt",
-        "sats usdt price prediction",
-        "sats usdt tradingview",
-        "sats usdt binance",
-        "sats usdt price"
+        "assets rate",
+        "pension rates assets test",
+        "pension rates assets",
+        "age pension rates assets test",
+        "australian pension rates assets test"
       ]
     },
     {
-      "keyword": "usdt to",
+      "keyword": "live rates",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "usdt to usd",
-        "usdt to inr",
-        "usdt to pkr",
-        "usdt to btc",
-        "usdt to naira"
+        "live rates",
+        "live rates comed",
+        "live rates of gold",
+        "live rates of gold and silver",
+        "live rates of silver"
       ]
     },
     {
-      "keyword": "to usd",
+      "keyword": "view real",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "to usd",
-        "to usd calculator",
-        "to usd converter",
-        "to usd exchange rate",
-        "to usd to cad"
+        "view real estate group",
+        "view real estate",
+        "view realty",
+        "view real estate group reviews",
+        "view real time satellite images"
       ]
     },
     {
-      "keyword": "to swiss",
+      "keyword": "own power",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "to swiss meaning",
-        "to swiss franc",
-        "to swiss cottage",
-        "to swiss cheese",
-        "to swiss butter"
+        "own power",
+        "owen power",
+        "owen power stats",
+        "owen power contract",
+        "owen power hockey"
       ]
     },
     {
-      "keyword": "eth to",
+      "keyword": "power of",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "eth to usd",
-        "eth to btc",
-        "eth to usdt",
-        "eth to usd converter",
-        "eth today"
+        "power of attorney",
+        "power off",
+        "power of attorney form",
+        "power off phone",
+        "power of you"
       ]
     },
     {
-      "keyword": "to australian",
+      "keyword": "of money",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "to australian shepherd",
-        "to australian dollar",
-        "to australian dollar exchange rate",
-        "to australian embassy",
-        "to australian universities"
+        "of money",
+        "of money and blood",
+        "of money on bets",
+        "of money on nfl bets",
+        "of money and blood where to watch"
       ]
     }
   ],
   "audits": [
     {
-      "url": "https://coinplayhub.bet",
+      "url": "https://kraken.com",
       "status": 200,
-      "title": "Free Crypto Calculator & Converter Tools | CoinPlayHub",
-      "title_length": 54,
-      "meta_description": "53 free crypto calculator tools: profit, tax, market cap, mining, staking and DCA calculators plus a live crypto converter to USD. Free, no sign-up.",
+      "title": "Kraken | Own the Power of Your Money \u2014 Crypto, Stocks & more",
+      "title_length": 60,
+      "meta_description": "Own the power of your money with Kraken. Trade crypto, stocks, futures, staking and more. Trusted by millions worldwide since 2011. Get started today.",
       "h1_count": 1,
-      "images_without_alt": 0,
-      "internal_links_found": 36
+      "images_without_alt": 5,
+      "internal_links_found": 103
     },
     {
-      "url": "https://coinplayhub.bet/tools",
+      "url": "https://www.kraken.com/prices/spot",
       "status": 200,
-      "title": "Crypto Calculators: Profit, Tax & Mining | CoinPlayHub",
-      "title_length": 54,
-      "meta_description": "All 53 free crypto calculators by category: profit, tax, market cap, mining, staking, DCA, converters, betting maths and wallet safety checks. Free.",
+      "title": "Crypto Spot Prices \u2013 Live Exchange Rates for 300+ Assets | Kraken",
+      "title_length": 65,
+      "meta_description": "View real-time crypto spot prices and exchange rates. Compare live rates for Bitcoin, Ethereum, and 300+ digital assets available for instant purchase on Kraken.",
       "h1_count": 1,
-      "images_without_alt": 0,
-      "internal_links_found": 63
+      "images_without_alt": 3,
+      "internal_links_found": 103
     },
     {
-      "url": "https://coinplayhub.bet/tools/crypto-prices",
+      "url": "https://www.kraken.com/prices/margin",
       "status": 200,
-      "title": "Live Crypto Prices: BTC, ETH, USDT Rates | CoinPlayHub",
-      "title_length": 54,
-      "meta_description": "Live crypto prices and exchange rates for Bitcoin, Ethereum, USDT, Solana, TRON, Litecoin and Dogecoin in USD, EUR, GBP, AUD, CHF, BRL and PKR. Free.",
+      "title": "Crypto Margin Assets \u2013 Leverage Rates, Limits & Eligible Coins | Kraken",
+      "title_length": 71,
+      "meta_description": "Explore margin-eligible crypto assets on Kraken. View leverage rates, borrowing limits, and available margin trading pairs for Bitcoin, Ethereum, and more.",
       "h1_count": 1,
-      "images_without_alt": 0,
-      "internal_links_found": 21
+      "images_without_alt": 2,
+      "internal_links_found": 103
     },
     {
-      "url": "https://coinplayhub.bet/tools/sats-converter",
+      "url": "https://www.kraken.com/prices/stocks",
       "status": 200,
-      "title": "Satoshi Converter: SATS to BTC, USD, EUR | CoinPlayHub",
-      "title_length": 54,
-      "meta_description": "Convert Satoshis to Bitcoin, USD, EUR, GBP, AUD, CHF, BRL or PKR and back at live prices. Type in any field and the others update instantly. Free.",
+      "title": "Stock & ETF Prices Today \u2013 Live US Equity Quotes | Kraken",
+      "title_length": 57,
+      "meta_description": "Track live stock and ETF prices on Kraken. View real-time US equity quotes, daily movers, and market data for the stocks and ETFs available to trade.",
       "h1_count": 1,
-      "images_without_alt": 0,
-      "internal_links_found": 29
+      "images_without_alt": 2,
+      "internal_links_found": 111
     },
     {
-      "url": "https://coinplayhub.bet/tools/bitcoin-to-gbp",
-      "error": "HTTPSConnectionPool(host='coinplayhub.bet', port=443): Read timed out. (read timeout=12)"
+      "url": "https://www.kraken.com/prices/futures",
+      "status": 200,
+      "title": "Crypto Futures Prices \u2013 Perpetual Rates & Funding Data | Kraken",
+      "title_length": 63,
+      "meta_description": "Track live crypto futures prices, perpetual contract rates, and real-time funding rate data. Compare futures across Bitcoin, Ethereum, and more on Kraken.",
+      "h1_count": 1,
+      "images_without_alt": 2,
+      "internal_links_found": 103
     },
     {
-      "url": "https://coinplayhub.bet/tools/bitcoin-to-aud",
+      "url": "https://www.kraken.com/prices/xstocks",
       "status": 200,
-      "title": "Bitcoin to AUD: Live BTC to Australian Dollar | CoinPlayHub",
-      "title_length": 59,
-      "meta_description": "Convert Bitcoin, Satoshis, USDT and ETH to Australian dollars (AUD) and back at live CoinGecko prices. See how many sats A$1 buys. Free and instant.",
+      "title": "Tokenized Stock Prices \u2013 24/7 Live Equity Token Rates | Kraken",
+      "title_length": 62,
+      "meta_description": "Track tokenized stock prices around the clock. View live rates for equity tokens available 24/7 on Kraken \u2014 trade stocks as tokens with no market close.",
       "h1_count": 1,
-      "images_without_alt": 0,
-      "internal_links_found": 21
+      "images_without_alt": 3,
+      "internal_links_found": 109
     },
     {
-      "url": "https://coinplayhub.bet/tools/bitcoin-to-usd",
+      "url": "https://www.kraken.com/es/prices/spot",
       "status": 200,
-      "title": "Bitcoin to USD: Live BTC to Dollar Converter | CoinPlayHub",
-      "title_length": 58,
-      "meta_description": "Convert Bitcoin, Satoshis, USDT and ETH to US dollars (USD) and back at live CoinGecko prices. See how many sats $1 buys. Free, instant, no sign-up.",
+      "title": "Crypto Spot Prices \u2013 Live Exchange Rates for 300+ Assets | Kraken",
+      "title_length": 65,
+      "meta_description": "View real-time crypto spot prices and exchange rates. Compare live rates for Bitcoin, Ethereum, and 300+ digital assets available for instant purchase on Kraken.",
       "h1_count": 1,
-      "images_without_alt": 0,
-      "internal_links_found": 21
+      "images_without_alt": 3,
+      "internal_links_found": 106
     },
     {
-      "url": "https://coinplayhub.bet/tools/bitcoin-to-chf",
+      "url": "https://www.kraken.com/de/prices/spot",
       "status": 200,
-      "title": "Bitcoin to CHF: Live BTC to Swiss Franc | CoinPlayHub",
-      "title_length": 53,
-      "meta_description": "Convert Bitcoin, Satoshis, USDT and ETH to Swiss francs (CHF) and back at live CoinGecko prices. See how many sats CHF 1 buys. Free, instant, no sign-up.",
+      "title": "Crypto Spot Prices \u2013 Live Exchange Rates for 300+ Assets | Kraken",
+      "title_length": 65,
+      "meta_description": "View real-time crypto spot prices and exchange rates. Compare live rates for Bitcoin, Ethereum, and 300+ digital assets available for instant purchase on Kraken.",
       "h1_count": 1,
-      "images_without_alt": 0,
-      "internal_links_found": 22
+      "images_without_alt": 3,
+      "internal_links_found": 106
     }
   ]
 }
