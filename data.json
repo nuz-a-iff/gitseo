@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 00:57 UTC",
+  "last_updated": "2026-12-19 03:38 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,89 +85,29 @@
     }
   ],
   "discovered_competitors": [
-    "x-rates.com",
-    "bankrate.com",
     "apmex.com",
-    "xe.com"
+    "xe.com",
+    "login.live.com",
+    "crypto.com"
   ],
   "competitor_profiles": [
     {
-      "domain": "x-rates.com",
-      "title": "Exchange Rates - X-Rates",
-      "pages_crawled": 4,
-      "overlap_score": 34,
-      "extracted_keywords": [
-        "personal data",
-        "exchange rates",
-        "today markets",
-        "we collect",
-        "we cookies",
-        "useful links",
-        "currency list",
-        "data protection"
-      ],
-      "keyword_gaps": [
-        "personal data",
-        "today markets",
-        "we collect",
-        "we cookies",
-        "useful links",
-        "currency list"
-      ]
-    },
-    {
-      "domain": "bankrate.com",
-      "title": "Bankrate \u2014 Compare Mortgage Rates & Financial Products",
-      "pages_crawled": 4,
-      "overlap_score": 28,
-      "extracted_keywords": [
-        "compare mortgage",
-        "guidance compare",
-        "aj dellinger",
-        "adam auriemma",
-        "cd rates",
-        "mortgage rates",
-        "savings accounts",
-        "compare rates"
-      ],
-      "keyword_gaps": [
-        "compare mortgage",
-        "guidance compare",
-        "aj dellinger",
-        "adam auriemma",
-        "cd rates",
-        "mortgage rates"
-      ]
-    },
-    {
       "domain": "apmex.com",
-      "title": "Precious Metals Dealer | Buy Gold and Silver | APMEX",
-      "pages_crawled": 4,
+      "title": "apmex.com",
+      "pages_crawled": 0,
       "overlap_score": 26,
       "extracted_keywords": [
-        "spot price",
-        "of gold",
-        "gold spot",
-        "gold maple",
-        "oz gold",
-        "maple leaf",
-        "precious metals",
-        "price of"
+        "apmex"
       ],
       "keyword_gaps": [
-        "spot price",
-        "of gold",
-        "gold spot",
-        "gold maple",
-        "oz gold",
-        "maple leaf"
+        "apmex"
       ]
     },
     {
       "domain": "xe.com",
       "title": "Xe: Currency Exchange Rates and International Money Transfers",
       "pages_crawled": 4,
-      "overlap_score": 26,
+      "overlap_score": 25,
       "extracted_keywords": [
         "international money",
         "money transfers",
@@ -186,368 +126,73 @@
         "transfer documents",
         "to countries"
       ]
+    },
+    {
+      "domain": "login.live.com",
+      "title": "Sign in to your Microsoft account",
+      "pages_crawled": 1,
+      "overlap_score": 25,
+      "extracted_keywords": [
+        "in to",
+        "to microsoft",
+        "microsoft account"
+      ],
+      "keyword_gaps": [
+        "in to",
+        "to microsoft",
+        "microsoft account"
+      ]
+    },
+    {
+      "domain": "crypto.com",
+      "title": "Crypto.com: Buy, Sell, Trade Crypto, Stocks & More",
+      "pages_crawled": 4,
+      "overlap_score": 24,
+      "extracted_keywords": [
+        "sell trade",
+        "up to",
+        "1m ago",
+        "mt limited",
+        "stocks etfs",
+        "cump ra",
+        "earn rewards",
+        "rewards safely"
+      ],
+      "keyword_gaps": [
+        "sell trade",
+        "up to",
+        "1m ago",
+        "mt limited",
+        "stocks etfs",
+        "cump ra"
+      ]
     }
   ],
   "authority": [],
   "backlinks_by_domain": {
     "kraken.com": [
       {
-        "linking_domain": "google.com",
-        "num_hosts": 18924,
-        "tld": "com",
-        "cg_authority": 94,
-        "cg_rank": 2
-      },
-      {
-        "linking_domain": "apple.com",
-        "num_hosts": 3287,
-        "tld": "com",
-        "cg_authority": 86,
-        "cg_rank": 19
-      },
-      {
-        "linking_domain": "wikipedia.org",
-        "num_hosts": 2050,
-        "tld": "org",
-        "cg_authority": 86,
-        "cg_rank": 35
-      },
-      {
-        "linking_domain": "microsoft.com",
-        "num_hosts": 2567,
-        "tld": "com",
-        "cg_authority": 84,
-        "cg_rank": 28
-      },
-      {
-        "linking_domain": "wordpress.org",
-        "num_hosts": 1370,
-        "tld": "org",
-        "cg_authority": 84,
-        "cg_rank": 15
-      },
-      {
-        "linking_domain": "github.com",
-        "num_hosts": 5953,
-        "tld": "com",
-        "cg_authority": 83,
-        "cg_rank": 21
-      },
-      {
-        "linking_domain": "amazonaws.com",
-        "num_hosts": 182758,
-        "tld": "com",
-        "cg_authority": 81,
-        "cg_rank": 48
-      },
-      {
-        "linking_domain": "cloudfront.net",
-        "num_hosts": 88154,
-        "tld": "net",
-        "cg_authority": 81,
-        "cg_rank": 38
-      },
-      {
-        "linking_domain": "blogspot.com",
-        "num_hosts": 4045210,
-        "tld": "com",
-        "cg_authority": 80,
-        "cg_rank": 106
-      },
-      {
-        "linking_domain": "github.io",
-        "num_hosts": 317964,
-        "tld": "io",
-        "cg_authority": 80,
-        "cg_rank": 78
-      }
-    ],
-    "x-rates.com": [
-      {
-        "linking_domain": "wikipedia.org",
-        "num_hosts": 2050,
-        "tld": "org",
-        "cg_authority": 86,
-        "cg_rank": 35
-      },
-      {
-        "linking_domain": "blogspot.com",
-        "num_hosts": 4045210,
-        "tld": "com",
-        "cg_authority": 80,
-        "cg_rank": 106
-      },
-      {
-        "linking_domain": "github.io",
-        "num_hosts": 317964,
-        "tld": "io",
-        "cg_authority": 80,
-        "cg_rank": 78
-      },
-      {
-        "linking_domain": "w3.org",
-        "num_hosts": 126,
-        "tld": "org",
-        "cg_authority": 80,
-        "cg_rank": 72
-      },
-      {
-        "linking_domain": "wikimedia.org",
-        "num_hosts": 1045,
-        "tld": "org",
-        "cg_authority": 77,
-        "cg_rank": 224
-      },
-      {
-        "linking_domain": "weebly.com",
-        "num_hosts": 519145,
-        "tld": "com",
-        "cg_authority": 76,
-        "cg_rank": 112
-      },
-      {
-        "linking_domain": "readthedocs.io",
-        "num_hosts": 24797,
-        "tld": "io",
-        "cg_authority": 73,
-        "cg_rank": 442
-      },
-      {
-        "linking_domain": "ucdavis.edu",
-        "num_hosts": 4108,
-        "tld": "edu",
-        "cg_authority": 69,
-        "cg_rank": 1730
-      },
-      {
-        "linking_domain": "columbia.edu",
-        "num_hosts": 3408,
-        "tld": "edu",
-        "cg_authority": 68,
-        "cg_rank": 132
-      },
-      {
-        "linking_domain": "zoho.com",
-        "num_hosts": 1155,
-        "tld": "com",
-        "cg_authority": 67,
-        "cg_rank": 577
-      }
-    ],
-    "bankrate.com": [
-      {
-        "linking_domain": "google.com",
-        "num_hosts": 18924,
-        "tld": "com",
-        "cg_authority": 94,
-        "cg_rank": 2
-      },
-      {
-        "linking_domain": "wikipedia.org",
-        "num_hosts": 2050,
-        "tld": "org",
-        "cg_authority": 86,
-        "cg_rank": 35
-      },
-      {
-        "linking_domain": "amazon.com",
-        "num_hosts": 1114,
-        "tld": "com",
-        "cg_authority": 83,
-        "cg_rank": 46
-      },
-      {
-        "linking_domain": "amazonaws.com",
-        "num_hosts": 182758,
-        "tld": "com",
-        "cg_authority": 81,
-        "cg_rank": 48
-      },
-      {
-        "linking_domain": "cloudfront.net",
-        "num_hosts": 88154,
-        "tld": "net",
-        "cg_authority": 81,
-        "cg_rank": 38
-      },
-      {
-        "linking_domain": "googleusercontent.com",
-        "num_hosts": 15962,
-        "tld": "com",
-        "cg_authority": 81,
-        "cg_rank": 64
-      },
-      {
-        "linking_domain": "mozilla.org",
-        "num_hosts": 1159,
-        "tld": "org",
-        "cg_authority": 81,
-        "cg_rank": 61
-      },
-      {
-        "linking_domain": "blogspot.com",
-        "num_hosts": 4045210,
-        "tld": "com",
-        "cg_authority": 80,
-        "cg_rank": 106
-      },
-      {
-        "linking_domain": "github.io",
-        "num_hosts": 317964,
-        "tld": "io",
-        "cg_authority": 80,
-        "cg_rank": 78
-      },
-      {
-        "linking_domain": "adobe.com",
-        "num_hosts": 2010,
-        "tld": "com",
-        "cg_authority": 80,
-        "cg_rank": 36
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
     "apmex.com": [
       {
-        "linking_domain": "google.com",
-        "num_hosts": 18924,
-        "tld": "com",
-        "cg_authority": 94,
-        "cg_rank": 2
-      },
-      {
-        "linking_domain": "wikipedia.org",
-        "num_hosts": 2050,
-        "tld": "org",
-        "cg_authority": 86,
-        "cg_rank": 35
-      },
-      {
-        "linking_domain": "github.com",
-        "num_hosts": 5953,
-        "tld": "com",
-        "cg_authority": 83,
-        "cg_rank": 21
-      },
-      {
-        "linking_domain": "amazonaws.com",
-        "num_hosts": 182758,
-        "tld": "com",
-        "cg_authority": 81,
-        "cg_rank": 48
-      },
-      {
-        "linking_domain": "blogspot.com",
-        "num_hosts": 4045210,
-        "tld": "com",
-        "cg_authority": 80,
-        "cg_rank": 106
-      },
-      {
-        "linking_domain": "github.io",
-        "num_hosts": 317964,
-        "tld": "io",
-        "cg_authority": 80,
-        "cg_rank": 78
-      },
-      {
-        "linking_domain": "medium.com",
-        "num_hosts": 112437,
-        "tld": "com",
-        "cg_authority": 79,
-        "cg_rank": 117
-      },
-      {
-        "linking_domain": "weebly.com",
-        "num_hosts": 519145,
-        "tld": "com",
-        "cg_authority": 76,
-        "cg_rank": 112
-      },
-      {
-        "linking_domain": "substack.com",
-        "num_hosts": 251926,
-        "tld": "com",
-        "cg_authority": 75,
-        "cg_rank": 263
-      },
-      {
-        "linking_domain": "vice.com",
-        "num_hosts": 210,
-        "tld": "com",
-        "cg_authority": 73,
-        "cg_rank": 912
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
     "xe.com": [
       {
-        "linking_domain": "google.com",
-        "num_hosts": 18924,
-        "tld": "com",
-        "cg_authority": 94,
-        "cg_rank": 2
-      },
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
+      }
+    ],
+    "login.live.com": [
       {
-        "linking_domain": "apple.com",
-        "num_hosts": 3287,
-        "tld": "com",
-        "cg_authority": 86,
-        "cg_rank": 19
-      },
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
+      }
+    ],
+    "crypto.com": [
       {
-        "linking_domain": "wikipedia.org",
-        "num_hosts": 2050,
-        "tld": "org",
-        "cg_authority": 86,
-        "cg_rank": 35
-      },
-      {
-        "linking_domain": "pinterest.com",
-        "num_hosts": 308,
-        "tld": "com",
-        "cg_authority": 86,
-        "cg_rank": 23
-      },
-      {
-        "linking_domain": "github.com",
-        "num_hosts": 5953,
-        "tld": "com",
-        "cg_authority": 83,
-        "cg_rank": 21
-      },
-      {
-        "linking_domain": "europa.eu",
-        "num_hosts": 3648,
-        "tld": "eu",
-        "cg_authority": 82,
-        "cg_rank": 51
-      },
-      {
-        "linking_domain": "amazonaws.com",
-        "num_hosts": 182758,
-        "tld": "com",
-        "cg_authority": 81,
-        "cg_rank": 48
-      },
-      {
-        "linking_domain": "cloudfront.net",
-        "num_hosts": 88154,
-        "tld": "net",
-        "cg_authority": 81,
-        "cg_rank": 38
-      },
-      {
-        "linking_domain": "googleusercontent.com",
-        "num_hosts": 15962,
-        "tld": "com",
-        "cg_authority": 81,
-        "cg_rank": 64
-      },
-      {
-        "linking_domain": "blogspot.com",
-        "num_hosts": 4045210,
-        "tld": "com",
-        "cg_authority": 80,
-        "cg_rank": 106
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ]
   },
@@ -672,7 +317,7 @@
       "meta_description": "Own the power of your money with Kraken. Trade crypto, stocks, futures, staking and more. Trusted by millions worldwide since 2011. Get started today.",
       "h1_count": 1,
       "images_without_alt": 5,
-      "internal_links_found": 103
+      "internal_links_found": 104
     },
     {
       "url": "https://www.kraken.com/prices/spot",
@@ -682,7 +327,7 @@
       "meta_description": "View real-time crypto spot prices and exchange rates. Compare live rates for Bitcoin, Ethereum, and 300+ digital assets available for instant purchase on Kraken.",
       "h1_count": 1,
       "images_without_alt": 3,
-      "internal_links_found": 103
+      "internal_links_found": 104
     },
     {
       "url": "https://www.kraken.com/prices/margin",
@@ -692,7 +337,7 @@
       "meta_description": "Explore margin-eligible crypto assets on Kraken. View leverage rates, borrowing limits, and available margin trading pairs for Bitcoin, Ethereum, and more.",
       "h1_count": 1,
       "images_without_alt": 2,
-      "internal_links_found": 103
+      "internal_links_found": 104
     },
     {
       "url": "https://www.kraken.com/prices/stocks",
@@ -702,7 +347,7 @@
       "meta_description": "Track live stock and ETF prices on Kraken. View real-time US equity quotes, daily movers, and market data for the stocks and ETFs available to trade.",
       "h1_count": 1,
       "images_without_alt": 2,
-      "internal_links_found": 111
+      "internal_links_found": 113
     },
     {
       "url": "https://www.kraken.com/prices/futures",
@@ -712,7 +357,7 @@
       "meta_description": "Track live crypto futures prices, perpetual contract rates, and real-time funding rate data. Compare futures across Bitcoin, Ethereum, and more on Kraken.",
       "h1_count": 1,
       "images_without_alt": 2,
-      "internal_links_found": 103
+      "internal_links_found": 104
     },
     {
       "url": "https://www.kraken.com/prices/xstocks",
@@ -722,7 +367,7 @@
       "meta_description": "Track tokenized stock prices around the clock. View live rates for equity tokens available 24/7 on Kraken \u2014 trade stocks as tokens with no market close.",
       "h1_count": 1,
       "images_without_alt": 3,
-      "internal_links_found": 109
+      "internal_links_found": 111
     },
     {
       "url": "https://www.kraken.com/es/prices/spot",
@@ -732,7 +377,7 @@
       "meta_description": "View real-time crypto spot prices and exchange rates. Compare live rates for Bitcoin, Ethereum, and 300+ digital assets available for instant purchase on Kraken.",
       "h1_count": 1,
       "images_without_alt": 3,
-      "internal_links_found": 106
+      "internal_links_found": 107
     },
     {
       "url": "https://www.kraken.com/de/prices/spot",
@@ -742,7 +387,7 @@
       "meta_description": "View real-time crypto spot prices and exchange rates. Compare live rates for Bitcoin, Ethereum, and 300+ digital assets available for instant purchase on Kraken.",
       "h1_count": 1,
       "images_without_alt": 3,
-      "internal_links_found": 106
+      "internal_links_found": 107
     }
   ]
 }
