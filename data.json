@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 03:23 UTC",
+  "last_updated": "2026-12-21 03:43 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,41 +85,17 @@
     }
   ],
   "discovered_competitors": [
-    "teslamotorsclub.com",
     "open.spotify.com",
     "xe.com",
-    "crypto.com"
+    "login.live.com",
+    "x-rates.com"
   ],
   "competitor_profiles": [
-    {
-      "domain": "teslamotorsclub.com",
-      "title": "Tesla Motors Club",
-      "pages_crawled": 4,
-      "overlap_score": 57,
-      "extracted_keywords": [
-        "tesla motors",
-        "motors club",
-        "drive electric",
-        "electric tesla",
-        "wear os",
-        "xcare ev",
-        "ev protection",
-        "blog blog"
-      ],
-      "keyword_gaps": [
-        "tesla motors",
-        "motors club",
-        "drive electric",
-        "electric tesla",
-        "wear os",
-        "xcare ev"
-      ]
-    },
     {
       "domain": "open.spotify.com",
       "title": "Spotify \u2013 Web Player",
       "pages_crawled": 4,
-      "overlap_score": 29,
+      "overlap_score": 46,
       "extracted_keywords": [
         "web player",
         "spotify"
@@ -133,7 +109,7 @@
       "domain": "xe.com",
       "title": "Xe: Currency Exchange Rates and International Money Transfers",
       "pages_crawled": 4,
-      "overlap_score": 26,
+      "overlap_score": 40,
       "extracted_keywords": [
         "international money",
         "money transfers",
@@ -154,38 +130,49 @@
       ]
     },
     {
-      "domain": "crypto.com",
-      "title": "Crypto.com: Buy, Sell, Trade Crypto, Stocks & More",
-      "pages_crawled": 4,
-      "overlap_score": 24,
+      "domain": "login.live.com",
+      "title": "Sign in to your Microsoft account",
+      "pages_crawled": 1,
+      "overlap_score": 29,
       "extracted_keywords": [
-        "sell trade",
-        "up to",
-        "1m ago",
-        "mt limited",
-        "stocks etfs",
-        "cump ra",
-        "earn rewards",
-        "rewards safely"
+        "in to",
+        "to microsoft",
+        "microsoft account"
       ],
       "keyword_gaps": [
-        "sell trade",
-        "up to",
-        "1m ago",
-        "mt limited",
-        "stocks etfs",
-        "cump ra"
+        "in to",
+        "to microsoft",
+        "microsoft account"
+      ]
+    },
+    {
+      "domain": "x-rates.com",
+      "title": "Exchange Rates - X-Rates",
+      "pages_crawled": 4,
+      "overlap_score": 28,
+      "extracted_keywords": [
+        "personal data",
+        "exchange rates",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list",
+        "data protection"
+      ],
+      "keyword_gaps": [
+        "personal data",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list"
       ]
     }
   ],
   "authority": [],
   "backlinks_by_domain": {
     "kraken.com": [
-      {
-        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
-      }
-    ],
-    "teslamotorsclub.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -200,7 +187,12 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "crypto.com": [
+    "login.live.com": [
+      {
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
+      }
+    ],
+    "x-rates.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -213,7 +205,7 @@
       "related_ideas": [
         "crypto spot trading",
         "crypto spot",
-        "crypto spot prices",
+        "crypto spot price",
         "crypto spot etfs",
         "crypto spot etf list"
       ]
@@ -222,19 +214,19 @@
       "keyword": "spot prices",
       "rank": "Not in Top 15",
       "related_ideas": [
+        "spot prices silver",
         "spot prices for gold and silver",
         "spot prices",
-        "spot prices silver",
-        "spot prices for gold and silver today",
-        "spot prices of gold"
+        "spot prices of gold",
+        "spot prices for gold and silver today"
       ]
     },
     {
       "keyword": "exchange rates",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "exchange rates",
         "exchange rates today",
+        "exchange rates",
         "exchange rates euro to dollar",
         "exchange rates currency converter",
         "exchange rates pounds to dollars"
@@ -255,11 +247,11 @@
       "keyword": "rates assets",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "assets rate",
         "pension rates assets test",
         "pension rates assets",
         "age pension rates assets test",
-        "australian pension rates assets test"
+        "australian pension rates assets test",
+        "fixed assets rates"
       ]
     },
     {
@@ -277,11 +269,11 @@
       "keyword": "view real",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "view real estate group",
-        "view real estate",
         "view realty",
-        "view real estate group reviews",
-        "view real time satellite images"
+        "view real estate",
+        "view real estate group",
+        "view real time satellite images",
+        "view real time map"
       ]
     },
     {
@@ -291,8 +283,8 @@
         "own power",
         "owen power",
         "owen power stats",
-        "owen power contract",
-        "owen power hockey"
+        "owen power hockey",
+        "owen power contract"
       ]
     },
     {
@@ -301,9 +293,9 @@
       "related_ideas": [
         "power of attorney",
         "power off",
-        "power of you",
-        "power of attorney form",
-        "power off phone"
+        "power of attorney washington state",
+        "power of attorney form washington state",
+        "power of you armani"
       ]
     },
     {
@@ -312,9 +304,9 @@
       "related_ideas": [
         "of money",
         "of money and blood",
+        "of money and blood where to watch",
         "of money on bets",
-        "of money on nfl bets",
-        "of money and blood where to watch"
+        "of money on nfl bets"
       ]
     }
   ],
