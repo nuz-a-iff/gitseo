@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 03:43 UTC",
+  "last_updated": "2026-12-22 05:17 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,71 +85,17 @@
     }
   ],
   "discovered_competitors": [
-    "open.spotify.com",
-    "xe.com",
-    "login.live.com",
-    "x-rates.com"
+    "x-rates.com",
+    "bankrate.com",
+    "apmex.com",
+    "coinmarketcap.com"
   ],
   "competitor_profiles": [
-    {
-      "domain": "open.spotify.com",
-      "title": "Spotify \u2013 Web Player",
-      "pages_crawled": 4,
-      "overlap_score": 46,
-      "extracted_keywords": [
-        "web player",
-        "spotify"
-      ],
-      "keyword_gaps": [
-        "web player",
-        "spotify"
-      ]
-    },
-    {
-      "domain": "xe.com",
-      "title": "Xe: Currency Exchange Rates and International Money Transfers",
-      "pages_crawled": 4,
-      "overlap_score": 40,
-      "extracted_keywords": [
-        "international money",
-        "money transfers",
-        "exchange rates",
-        "currency exchange",
-        "rates international",
-        "transfer documents",
-        "to countries",
-        "send money"
-      ],
-      "keyword_gaps": [
-        "international money",
-        "money transfers",
-        "currency exchange",
-        "rates international",
-        "transfer documents",
-        "to countries"
-      ]
-    },
-    {
-      "domain": "login.live.com",
-      "title": "Sign in to your Microsoft account",
-      "pages_crawled": 1,
-      "overlap_score": 29,
-      "extracted_keywords": [
-        "in to",
-        "to microsoft",
-        "microsoft account"
-      ],
-      "keyword_gaps": [
-        "in to",
-        "to microsoft",
-        "microsoft account"
-      ]
-    },
     {
       "domain": "x-rates.com",
       "title": "Exchange Rates - X-Rates",
       "pages_crawled": 4,
-      "overlap_score": 28,
+      "overlap_score": 38,
       "extracted_keywords": [
         "personal data",
         "exchange rates",
@@ -168,6 +114,78 @@
         "useful links",
         "currency list"
       ]
+    },
+    {
+      "domain": "bankrate.com",
+      "title": "Bankrate \u2014 Compare Mortgage Rates & Financial Products",
+      "pages_crawled": 4,
+      "overlap_score": 29,
+      "extracted_keywords": [
+        "compare mortgage",
+        "guidance compare",
+        "aj dellinger",
+        "adam auriemma",
+        "cd rates",
+        "mortgage rates",
+        "savings accounts",
+        "compare rates"
+      ],
+      "keyword_gaps": [
+        "compare mortgage",
+        "guidance compare",
+        "aj dellinger",
+        "adam auriemma",
+        "cd rates",
+        "mortgage rates"
+      ]
+    },
+    {
+      "domain": "apmex.com",
+      "title": "Precious Metals Dealer | Buy Gold and Silver | APMEX",
+      "pages_crawled": 4,
+      "overlap_score": 26,
+      "extracted_keywords": [
+        "spot price",
+        "of gold",
+        "gold spot",
+        "gold maple",
+        "oz gold",
+        "maple leaf",
+        "precious metals",
+        "price of"
+      ],
+      "keyword_gaps": [
+        "spot price",
+        "of gold",
+        "gold spot",
+        "gold maple",
+        "oz gold",
+        "maple leaf"
+      ]
+    },
+    {
+      "domain": "coinmarketcap.com",
+      "title": "Cryptocurrency Prices, Charts And Market Capitalizations | CoinMarketCap",
+      "pages_crawled": 4,
+      "overlap_score": 24,
+      "extracted_keywords": [
+        "dex api",
+        "cryptocurrency prices",
+        "frequently asked",
+        "asked questions",
+        "market data",
+        "crypto market",
+        "data api",
+        "chain token"
+      ],
+      "keyword_gaps": [
+        "dex api",
+        "cryptocurrency prices",
+        "frequently asked",
+        "asked questions",
+        "market data",
+        "crypto market"
+      ]
     }
   ],
   "authority": [],
@@ -177,22 +195,22 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "open.spotify.com": [
-      {
-        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
-      }
-    ],
-    "xe.com": [
-      {
-        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
-      }
-    ],
-    "login.live.com": [
-      {
-        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
-      }
-    ],
     "x-rates.com": [
+      {
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
+      }
+    ],
+    "bankrate.com": [
+      {
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
+      }
+    ],
+    "apmex.com": [
+      {
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
+      }
+    ],
+    "coinmarketcap.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -205,7 +223,7 @@
       "related_ideas": [
         "crypto spot trading",
         "crypto spot",
-        "crypto spot price",
+        "crypto spot prices",
         "crypto spot etfs",
         "crypto spot etf list"
       ]
@@ -214,19 +232,19 @@
       "keyword": "spot prices",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "spot prices silver",
         "spot prices for gold and silver",
         "spot prices",
-        "spot prices of gold",
-        "spot prices for gold and silver today"
+        "spot prices silver",
+        "spot prices for gold and silver today",
+        "spot prices of gold"
       ]
     },
     {
       "keyword": "exchange rates",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "exchange rates today",
         "exchange rates",
+        "exchange rates today",
         "exchange rates euro to dollar",
         "exchange rates currency converter",
         "exchange rates pounds to dollars"
@@ -269,11 +287,11 @@
       "keyword": "view real",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "view realty",
-        "view real estate",
         "view real estate group",
-        "view real time satellite images",
-        "view real time map"
+        "view real estate",
+        "view realty",
+        "view real estate group reviews",
+        "view real time satellite images"
       ]
     },
     {
@@ -283,8 +301,8 @@
         "own power",
         "owen power",
         "owen power stats",
-        "owen power hockey",
-        "owen power contract"
+        "owen power contract",
+        "owen power hockey"
       ]
     },
     {
@@ -293,9 +311,9 @@
       "related_ideas": [
         "power of attorney",
         "power off",
-        "power of attorney washington state",
-        "power of attorney form washington state",
-        "power of you armani"
+        "power of attorney form",
+        "power of you",
+        "power off phone"
       ]
     },
     {
@@ -304,9 +322,9 @@
       "related_ideas": [
         "of money",
         "of money and blood",
-        "of money and blood where to watch",
         "of money on bets",
-        "of money on nfl bets"
+        "of money on nfl bets",
+        "of money and blood where to watch"
       ]
     }
   ],
@@ -349,7 +367,7 @@
       "meta_description": "Track live stock and ETF prices on Kraken. View real-time US equity quotes, daily movers, and market data for the stocks and ETFs available to trade.",
       "h1_count": 1,
       "images_without_alt": 2,
-      "internal_links_found": 113
+      "internal_links_found": 112
     },
     {
       "url": "https://www.kraken.com/prices/futures",
