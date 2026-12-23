@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 05:17 UTC",
+  "last_updated": "2026-12-23 04:33 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,17 +85,31 @@
     }
   ],
   "discovered_competitors": [
+    "open.spotify.com",
     "x-rates.com",
     "bankrate.com",
-    "apmex.com",
-    "coinmarketcap.com"
+    "xe.com"
   ],
   "competitor_profiles": [
+    {
+      "domain": "open.spotify.com",
+      "title": "Spotify \u2013 Web Player",
+      "pages_crawled": 4,
+      "overlap_score": 35,
+      "extracted_keywords": [
+        "web player",
+        "spotify"
+      ],
+      "keyword_gaps": [
+        "web player",
+        "spotify"
+      ]
+    },
     {
       "domain": "x-rates.com",
       "title": "Exchange Rates - X-Rates",
       "pages_crawled": 4,
-      "overlap_score": 38,
+      "overlap_score": 35,
       "extracted_keywords": [
         "personal data",
         "exchange rates",
@@ -140,57 +154,38 @@
       ]
     },
     {
-      "domain": "apmex.com",
-      "title": "Precious Metals Dealer | Buy Gold and Silver | APMEX",
+      "domain": "xe.com",
+      "title": "Xe: Currency Exchange Rates and International Money Transfers",
       "pages_crawled": 4,
       "overlap_score": 26,
       "extracted_keywords": [
-        "spot price",
-        "of gold",
-        "gold spot",
-        "gold maple",
-        "oz gold",
-        "maple leaf",
-        "precious metals",
-        "price of"
+        "international money",
+        "money transfers",
+        "exchange rates",
+        "currency exchange",
+        "rates international",
+        "transfer documents",
+        "to countries",
+        "send money"
       ],
       "keyword_gaps": [
-        "spot price",
-        "of gold",
-        "gold spot",
-        "gold maple",
-        "oz gold",
-        "maple leaf"
-      ]
-    },
-    {
-      "domain": "coinmarketcap.com",
-      "title": "Cryptocurrency Prices, Charts And Market Capitalizations | CoinMarketCap",
-      "pages_crawled": 4,
-      "overlap_score": 24,
-      "extracted_keywords": [
-        "dex api",
-        "cryptocurrency prices",
-        "frequently asked",
-        "asked questions",
-        "market data",
-        "crypto market",
-        "data api",
-        "chain token"
-      ],
-      "keyword_gaps": [
-        "dex api",
-        "cryptocurrency prices",
-        "frequently asked",
-        "asked questions",
-        "market data",
-        "crypto market"
+        "international money",
+        "money transfers",
+        "currency exchange",
+        "rates international",
+        "transfer documents",
+        "to countries"
       ]
     }
   ],
   "authority": [],
   "backlinks_by_domain": {
     "kraken.com": [
+      {
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
+      }
+    ],
+    "open.spotify.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -205,12 +200,7 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "apmex.com": [
-      {
-        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
-      }
-    ],
-    "coinmarketcap.com": [
+    "xe.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -232,9 +222,9 @@
       "keyword": "spot prices",
       "rank": "Not in Top 15",
       "related_ideas": [
+        "spot prices silver",
         "spot prices for gold and silver",
         "spot prices",
-        "spot prices silver",
         "spot prices for gold and silver today",
         "spot prices of gold"
       ]
@@ -257,8 +247,8 @@
         "live exchange rates",
         "live exchange",
         "live exchange rates today",
-        "live exchange jobs",
-        "live exchange rates oanda"
+        "live exchange rates oanda",
+        "live exchange jobs"
       ]
     },
     {
@@ -302,7 +292,7 @@
         "owen power",
         "owen power stats",
         "owen power contract",
-        "owen power hockey"
+        "owen power draft"
       ]
     },
     {
@@ -367,7 +357,7 @@
       "meta_description": "Track live stock and ETF prices on Kraken. View real-time US equity quotes, daily movers, and market data for the stocks and ETFs available to trade.",
       "h1_count": 1,
       "images_without_alt": 2,
-      "internal_links_found": 112
+      "internal_links_found": 113
     },
     {
       "url": "https://www.kraken.com/prices/futures",
