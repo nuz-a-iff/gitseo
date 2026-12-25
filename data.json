@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 04:40 UTC",
+  "last_updated": "2026-12-25 04:21 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,26 +85,72 @@
     }
   ],
   "discovered_competitors": [
-    "t.me",
-    "bankrate.com",
-    "login.live.com",
-    "apmex.com"
+    "x-rates.com",
+    "open.spotify.com",
+    "xe.com",
+    "bankrate.com"
   ],
   "competitor_profiles": [
     {
-      "domain": "t.me",
-      "title": "Telegram Messenger",
+      "domain": "x-rates.com",
+      "title": "Exchange Rates - X-Rates",
       "pages_crawled": 4,
-      "overlap_score": 92,
+      "overlap_score": 38,
       "extracted_keywords": [
-        "telegram messenger",
-        "era of",
-        "of messaging"
+        "personal data",
+        "exchange rates",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list",
+        "data protection"
       ],
       "keyword_gaps": [
-        "telegram messenger",
-        "era of",
-        "of messaging"
+        "personal data",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list"
+      ]
+    },
+    {
+      "domain": "open.spotify.com",
+      "title": "Spotify \u2013 Web Player",
+      "pages_crawled": 4,
+      "overlap_score": 36,
+      "extracted_keywords": [
+        "web player",
+        "spotify"
+      ],
+      "keyword_gaps": [
+        "web player",
+        "spotify"
+      ]
+    },
+    {
+      "domain": "xe.com",
+      "title": "Xe: Currency Exchange Rates and International Money Transfers",
+      "pages_crawled": 4,
+      "overlap_score": 36,
+      "extracted_keywords": [
+        "international money",
+        "money transfers",
+        "exchange rates",
+        "currency exchange",
+        "rates international",
+        "transfer documents",
+        "to countries",
+        "send money"
+      ],
+      "keyword_gaps": [
+        "international money",
+        "money transfers",
+        "currency exchange",
+        "rates international",
+        "transfer documents",
+        "to countries"
       ]
     },
     {
@@ -130,46 +176,6 @@
         "cd rates",
         "mortgage rates"
       ]
-    },
-    {
-      "domain": "login.live.com",
-      "title": "Sign in to your Microsoft account",
-      "pages_crawled": 1,
-      "overlap_score": 27,
-      "extracted_keywords": [
-        "in to",
-        "to microsoft",
-        "microsoft account"
-      ],
-      "keyword_gaps": [
-        "in to",
-        "to microsoft",
-        "microsoft account"
-      ]
-    },
-    {
-      "domain": "apmex.com",
-      "title": "Precious Metals Dealer | Buy Gold and Silver | APMEX",
-      "pages_crawled": 4,
-      "overlap_score": 26,
-      "extracted_keywords": [
-        "spot price",
-        "of gold",
-        "gold spot",
-        "gold maple",
-        "oz gold",
-        "maple leaf",
-        "precious metals",
-        "price of"
-      ],
-      "keyword_gaps": [
-        "spot price",
-        "of gold",
-        "gold spot",
-        "gold maple",
-        "oz gold",
-        "maple leaf"
-      ]
     }
   ],
   "authority": [],
@@ -179,22 +185,22 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "t.me": [
+    "x-rates.com": [
+      {
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
+      }
+    ],
+    "open.spotify.com": [
+      {
+        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
+      }
+    ],
+    "xe.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
     "bankrate.com": [
-      {
-        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
-      }
-    ],
-    "login.live.com": [
-      {
-        "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
-      }
-    ],
-    "apmex.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -228,10 +234,10 @@
       "rank": "Not in Top 15",
       "related_ideas": [
         "exchange rates",
+        "exchange rates today",
         "exchange rates euro to dollar",
         "exchange rates currency converter",
-        "exchange rates pounds to dollars",
-        "exchange rates definition"
+        "exchange rates usd to php"
       ]
     },
     {
@@ -271,11 +277,11 @@
       "keyword": "view real",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "view real estate group",
-        "view real estate",
         "view realty",
-        "view real estate group reviews",
-        "view real time satellite images"
+        "view real estate",
+        "view real estate group",
+        "view real time satellite images",
+        "view real time map"
       ]
     },
     {
@@ -296,19 +302,19 @@
         "power of attorney",
         "power off",
         "power of attorney form",
-        "power off phone",
-        "power of you armani"
+        "power of you",
+        "power off phone"
       ]
     },
     {
       "keyword": "of money",
       "rank": "Not in Top 15",
       "related_ideas": [
+        "of money on ncaaf",
         "of money",
         "of money and blood",
-        "of money on bets",
-        "of money on nfl bets",
-        "of money and blood where to watch"
+        "of money and blood where to watch",
+        "of money on nfl bets"
       ]
     }
   ],
@@ -371,7 +377,7 @@
       "meta_description": "Track tokenized stock prices around the clock. View live rates for equity tokens available 24/7 on Kraken \u2014 trade stocks as tokens with no market close.",
       "h1_count": 1,
       "images_without_alt": 3,
-      "internal_links_found": 112
+      "internal_links_found": 111
     },
     {
       "url": "https://www.kraken.com/es/prices/spot",
