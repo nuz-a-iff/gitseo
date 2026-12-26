@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 04:21 UTC",
+  "last_updated": "2026-12-26 04:19 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,41 +85,29 @@
     }
   ],
   "discovered_competitors": [
-    "x-rates.com",
+    "jlaforums.com",
     "open.spotify.com",
     "xe.com",
-    "bankrate.com"
+    "login.live.com"
   ],
   "competitor_profiles": [
     {
-      "domain": "x-rates.com",
-      "title": "Exchange Rates - X-Rates",
-      "pages_crawled": 4,
-      "overlap_score": 38,
+      "domain": "jlaforums.com",
+      "title": "jlaforums.com",
+      "pages_crawled": 0,
+      "overlap_score": 105,
       "extracted_keywords": [
-        "personal data",
-        "exchange rates",
-        "today markets",
-        "we collect",
-        "we cookies",
-        "useful links",
-        "currency list",
-        "data protection"
+        "jlaforums"
       ],
       "keyword_gaps": [
-        "personal data",
-        "today markets",
-        "we collect",
-        "we cookies",
-        "useful links",
-        "currency list"
+        "jlaforums"
       ]
     },
     {
       "domain": "open.spotify.com",
       "title": "Spotify \u2013 Web Player",
       "pages_crawled": 4,
-      "overlap_score": 36,
+      "overlap_score": 32,
       "extracted_keywords": [
         "web player",
         "spotify"
@@ -133,7 +121,7 @@
       "domain": "xe.com",
       "title": "Xe: Currency Exchange Rates and International Money Transfers",
       "pages_crawled": 4,
-      "overlap_score": 36,
+      "overlap_score": 26,
       "extracted_keywords": [
         "international money",
         "money transfers",
@@ -154,27 +142,19 @@
       ]
     },
     {
-      "domain": "bankrate.com",
-      "title": "Bankrate \u2014 Compare Mortgage Rates & Financial Products",
-      "pages_crawled": 4,
-      "overlap_score": 29,
+      "domain": "login.live.com",
+      "title": "Sign in to your Microsoft account",
+      "pages_crawled": 1,
+      "overlap_score": 25,
       "extracted_keywords": [
-        "compare mortgage",
-        "guidance compare",
-        "aj dellinger",
-        "adam auriemma",
-        "cd rates",
-        "mortgage rates",
-        "savings accounts",
-        "compare rates"
+        "in to",
+        "to microsoft",
+        "microsoft account"
       ],
       "keyword_gaps": [
-        "compare mortgage",
-        "guidance compare",
-        "aj dellinger",
-        "adam auriemma",
-        "cd rates",
-        "mortgage rates"
+        "in to",
+        "to microsoft",
+        "microsoft account"
       ]
     }
   ],
@@ -185,7 +165,7 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "x-rates.com": [
+    "jlaforums.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -200,7 +180,7 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "bankrate.com": [
+    "login.live.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -234,10 +214,10 @@
       "rank": "Not in Top 15",
       "related_ideas": [
         "exchange rates",
-        "exchange rates today",
         "exchange rates euro to dollar",
         "exchange rates currency converter",
-        "exchange rates usd to php"
+        "exchange rates pounds to dollars",
+        "exchange rates definition"
       ]
     },
     {
@@ -277,11 +257,11 @@
       "keyword": "view real",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "view realty",
-        "view real estate",
         "view real estate group",
-        "view real time satellite images",
-        "view real time map"
+        "view real estate",
+        "view realty",
+        "view real estate group reviews",
+        "view real time satellite images"
       ]
     },
     {
@@ -301,20 +281,20 @@
       "related_ideas": [
         "power of attorney",
         "power off",
+        "power of you armani",
         "power of attorney form",
-        "power of you",
-        "power off phone"
+        "power of you"
       ]
     },
     {
       "keyword": "of money",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "of money on ncaaf",
         "of money",
         "of money and blood",
-        "of money and blood where to watch",
-        "of money on nfl bets"
+        "of money on bets",
+        "of money on nfl bets",
+        "of money and blood where to watch"
       ]
     }
   ],
