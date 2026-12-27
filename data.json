@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 04:19 UTC",
+  "last_updated": "2026-12-27 03:58 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,29 +85,41 @@
     }
   ],
   "discovered_competitors": [
-    "jlaforums.com",
+    "blueskiesretroresort.com",
     "open.spotify.com",
-    "xe.com",
-    "login.live.com"
+    "login.live.com",
+    "crypto.com"
   ],
   "competitor_profiles": [
     {
-      "domain": "jlaforums.com",
-      "title": "jlaforums.com",
-      "pages_crawled": 0,
+      "domain": "blueskiesretroresort.com",
+      "title": "Blue Skies Retro Resort",
+      "pages_crawled": 4,
       "overlap_score": 105,
       "extracted_keywords": [
-        "jlaforums"
+        "blue skies",
+        "skies retro",
+        "retro resort",
+        "miss lottie",
+        "miss abby",
+        "location us",
+        "miss mary",
+        "mary longbottom"
       ],
       "keyword_gaps": [
-        "jlaforums"
+        "blue skies",
+        "skies retro",
+        "retro resort",
+        "miss lottie",
+        "miss abby",
+        "location us"
       ]
     },
     {
       "domain": "open.spotify.com",
       "title": "Spotify \u2013 Web Player",
       "pages_crawled": 4,
-      "overlap_score": 32,
+      "overlap_score": 36,
       "extracted_keywords": [
         "web player",
         "spotify"
@@ -115,37 +127,13 @@
       "keyword_gaps": [
         "web player",
         "spotify"
-      ]
-    },
-    {
-      "domain": "xe.com",
-      "title": "Xe: Currency Exchange Rates and International Money Transfers",
-      "pages_crawled": 4,
-      "overlap_score": 26,
-      "extracted_keywords": [
-        "international money",
-        "money transfers",
-        "exchange rates",
-        "currency exchange",
-        "rates international",
-        "transfer documents",
-        "to countries",
-        "send money"
-      ],
-      "keyword_gaps": [
-        "international money",
-        "money transfers",
-        "currency exchange",
-        "rates international",
-        "transfer documents",
-        "to countries"
       ]
     },
     {
       "domain": "login.live.com",
       "title": "Sign in to your Microsoft account",
       "pages_crawled": 1,
-      "overlap_score": 25,
+      "overlap_score": 28,
       "extracted_keywords": [
         "in to",
         "to microsoft",
@@ -155,6 +143,30 @@
         "in to",
         "to microsoft",
         "microsoft account"
+      ]
+    },
+    {
+      "domain": "crypto.com",
+      "title": "Crypto.com: Buy, Sell, Trade Crypto, Stocks & More",
+      "pages_crawled": 4,
+      "overlap_score": 25,
+      "extracted_keywords": [
+        "sell trade",
+        "up to",
+        "1m ago",
+        "mt limited",
+        "stocks etfs",
+        "cump ra",
+        "earn rewards",
+        "rewards safely"
+      ],
+      "keyword_gaps": [
+        "sell trade",
+        "up to",
+        "1m ago",
+        "mt limited",
+        "stocks etfs",
+        "cump ra"
       ]
     }
   ],
@@ -165,7 +177,7 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "jlaforums.com": [
+    "blueskiesretroresort.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -175,12 +187,12 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "xe.com": [
+    "login.live.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "login.live.com": [
+    "crypto.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -214,10 +226,10 @@
       "rank": "Not in Top 15",
       "related_ideas": [
         "exchange rates",
+        "exchange rates today",
         "exchange rates euro to dollar",
         "exchange rates currency converter",
-        "exchange rates pounds to dollars",
-        "exchange rates definition"
+        "exchange rates pounds to dollars"
       ]
     },
     {
@@ -257,11 +269,11 @@
       "keyword": "view real",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "view real estate group",
-        "view real estate",
         "view realty",
-        "view real estate group reviews",
-        "view real time satellite images"
+        "view real estate",
+        "view real estate group",
+        "view real time satellite images",
+        "view real time map"
       ]
     },
     {
@@ -281,8 +293,8 @@
       "related_ideas": [
         "power of attorney",
         "power off",
-        "power of you armani",
-        "power of attorney form",
+        "power of attorney washington state",
+        "power of attorney form washington state",
         "power of you"
       ]
     },
@@ -292,9 +304,9 @@
       "related_ideas": [
         "of money",
         "of money and blood",
-        "of money on bets",
+        "of money and blood where to watch",
         "of money on nfl bets",
-        "of money and blood where to watch"
+        "of money on bets"
       ]
     }
   ],
