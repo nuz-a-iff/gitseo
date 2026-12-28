@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 03:58 UTC",
+  "last_updated": "2026-12-28 04:26 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,88 +85,106 @@
     }
   ],
   "discovered_competitors": [
-    "blueskiesretroresort.com",
-    "open.spotify.com",
-    "login.live.com",
-    "crypto.com"
+    "x-rates.com",
+    "bankrate.com",
+    "kitco.com",
+    "xe.com"
   ],
   "competitor_profiles": [
     {
-      "domain": "blueskiesretroresort.com",
-      "title": "Blue Skies Retro Resort",
-      "pages_crawled": 4,
-      "overlap_score": 105,
-      "extracted_keywords": [
-        "blue skies",
-        "skies retro",
-        "retro resort",
-        "miss lottie",
-        "miss abby",
-        "location us",
-        "miss mary",
-        "mary longbottom"
-      ],
-      "keyword_gaps": [
-        "blue skies",
-        "skies retro",
-        "retro resort",
-        "miss lottie",
-        "miss abby",
-        "location us"
-      ]
-    },
-    {
-      "domain": "open.spotify.com",
-      "title": "Spotify \u2013 Web Player",
+      "domain": "x-rates.com",
+      "title": "Exchange Rates - X-Rates",
       "pages_crawled": 4,
       "overlap_score": 36,
       "extracted_keywords": [
-        "web player",
-        "spotify"
+        "personal data",
+        "exchange rates",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list",
+        "data protection"
       ],
       "keyword_gaps": [
-        "web player",
-        "spotify"
+        "personal data",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list"
       ]
     },
     {
-      "domain": "login.live.com",
-      "title": "Sign in to your Microsoft account",
-      "pages_crawled": 1,
-      "overlap_score": 28,
-      "extracted_keywords": [
-        "in to",
-        "to microsoft",
-        "microsoft account"
-      ],
-      "keyword_gaps": [
-        "in to",
-        "to microsoft",
-        "microsoft account"
-      ]
-    },
-    {
-      "domain": "crypto.com",
-      "title": "Crypto.com: Buy, Sell, Trade Crypto, Stocks & More",
+      "domain": "bankrate.com",
+      "title": "Bankrate \u2014 Compare Mortgage Rates & Financial Products",
       "pages_crawled": 4,
-      "overlap_score": 25,
+      "overlap_score": 29,
       "extracted_keywords": [
-        "sell trade",
-        "up to",
-        "1m ago",
-        "mt limited",
-        "stocks etfs",
-        "cump ra",
-        "earn rewards",
-        "rewards safely"
+        "compare mortgage",
+        "guidance compare",
+        "aj dellinger",
+        "adam auriemma",
+        "cd rates",
+        "mortgage rates",
+        "savings accounts",
+        "compare rates"
       ],
       "keyword_gaps": [
-        "sell trade",
-        "up to",
-        "1m ago",
-        "mt limited",
-        "stocks etfs",
-        "cump ra"
+        "compare mortgage",
+        "guidance compare",
+        "aj dellinger",
+        "adam auriemma",
+        "cd rates",
+        "mortgage rates"
+      ]
+    },
+    {
+      "domain": "kitco.com",
+      "title": "Live Gold Prices | Gold News And Analysis | Mining News | KITCO",
+      "pages_crawled": 4,
+      "overlap_score": 26,
+      "extracted_keywords": [
+        "live gold",
+        "video news",
+        "gold prices",
+        "gold news",
+        "mining news",
+        "market news",
+        "news analysis",
+        "exchange metal"
+      ],
+      "keyword_gaps": [
+        "live gold",
+        "video news",
+        "gold prices",
+        "gold news",
+        "mining news",
+        "market news"
+      ]
+    },
+    {
+      "domain": "xe.com",
+      "title": "Xe: Currency Exchange Rates and International Money Transfers",
+      "pages_crawled": 4,
+      "overlap_score": 26,
+      "extracted_keywords": [
+        "international money",
+        "money transfers",
+        "exchange rates",
+        "currency exchange",
+        "rates international",
+        "transfer documents",
+        "to countries",
+        "send money"
+      ],
+      "keyword_gaps": [
+        "international money",
+        "money transfers",
+        "currency exchange",
+        "rates international",
+        "transfer documents",
+        "to countries"
       ]
     }
   ],
@@ -177,22 +195,22 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "blueskiesretroresort.com": [
+    "x-rates.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "open.spotify.com": [
+    "bankrate.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "login.live.com": [
+    "kitco.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "crypto.com": [
+    "xe.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -229,7 +247,7 @@
         "exchange rates today",
         "exchange rates euro to dollar",
         "exchange rates currency converter",
-        "exchange rates pounds to dollars"
+        "exchange rates and international trade"
       ]
     },
     {
@@ -282,9 +300,9 @@
       "related_ideas": [
         "own power",
         "owen power",
-        "owen power stats",
-        "owen power contract",
-        "owen power draft"
+        "owen power football",
+        "owen power srv",
+        "owen power stats"
       ]
     },
     {
@@ -293,9 +311,9 @@
       "related_ideas": [
         "power of attorney",
         "power off",
-        "power of attorney washington state",
-        "power of attorney form washington state",
-        "power of you"
+        "power of attorney california",
+        "power of you perfume",
+        "power of you extremely"
       ]
     },
     {
