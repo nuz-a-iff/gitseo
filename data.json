@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 05:42 UTC",
+  "last_updated": "2026-12-30 04:42 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,98 +85,98 @@
     }
   ],
   "discovered_competitors": [
-    "sce.com",
-    "login.live.com",
-    "xe.com",
-    "crypto.com"
+    "t.me",
+    "x-rates.com",
+    "bankrate.com",
+    "kitco.com"
   ],
   "competitor_profiles": [
     {
-      "domain": "sce.com",
-      "title": "Welcome to SCE",
+      "domain": "t.me",
+      "title": "Telegram Messenger",
       "pages_crawled": 4,
-      "overlap_score": 105,
+      "overlap_score": 92,
       "extracted_keywords": [
-        "stay safe",
-        "safe during",
-        "during dangerous",
-        "dangerous storm",
-        "southern california",
-        "california edison",
-        "powering progress",
-        "progress public"
+        "telegram messenger",
+        "era of",
+        "of messaging"
       ],
       "keyword_gaps": [
-        "stay safe",
-        "safe during",
-        "during dangerous",
-        "dangerous storm",
-        "southern california",
-        "california edison"
+        "telegram messenger",
+        "era of",
+        "of messaging"
       ]
     },
     {
-      "domain": "login.live.com",
-      "title": "Sign in to your Microsoft account",
-      "pages_crawled": 1,
+      "domain": "x-rates.com",
+      "title": "Exchange Rates - X-Rates",
+      "pages_crawled": 4,
+      "overlap_score": 34,
+      "extracted_keywords": [
+        "personal data",
+        "exchange rates",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list",
+        "data protection"
+      ],
+      "keyword_gaps": [
+        "personal data",
+        "today markets",
+        "we collect",
+        "we cookies",
+        "useful links",
+        "currency list"
+      ]
+    },
+    {
+      "domain": "bankrate.com",
+      "title": "Bankrate \u2014 Compare Mortgage Rates & Financial Products",
+      "pages_crawled": 4,
+      "overlap_score": 29,
+      "extracted_keywords": [
+        "compare mortgage",
+        "guidance compare",
+        "aj dellinger",
+        "adam auriemma",
+        "cd rates",
+        "mortgage rates",
+        "savings accounts",
+        "compare rates"
+      ],
+      "keyword_gaps": [
+        "compare mortgage",
+        "guidance compare",
+        "aj dellinger",
+        "adam auriemma",
+        "cd rates",
+        "mortgage rates"
+      ]
+    },
+    {
+      "domain": "kitco.com",
+      "title": "Live Gold Prices | Gold News And Analysis | Mining News | KITCO",
+      "pages_crawled": 4,
       "overlap_score": 27,
       "extracted_keywords": [
-        "in to",
-        "to microsoft",
-        "microsoft account"
+        "live gold",
+        "video news",
+        "gold prices",
+        "gold news",
+        "mining news",
+        "market news",
+        "news analysis",
+        "exchange metal"
       ],
       "keyword_gaps": [
-        "in to",
-        "to microsoft",
-        "microsoft account"
-      ]
-    },
-    {
-      "domain": "xe.com",
-      "title": "Xe: Currency Exchange Rates and International Money Transfers",
-      "pages_crawled": 4,
-      "overlap_score": 26,
-      "extracted_keywords": [
-        "international money",
-        "money transfers",
-        "exchange rates",
-        "currency exchange",
-        "rates international",
-        "transfer documents",
-        "to countries",
-        "send money"
-      ],
-      "keyword_gaps": [
-        "international money",
-        "money transfers",
-        "currency exchange",
-        "rates international",
-        "transfer documents",
-        "to countries"
-      ]
-    },
-    {
-      "domain": "crypto.com",
-      "title": "Crypto.com: Buy, Sell, Trade Crypto, Stocks & More",
-      "pages_crawled": 4,
-      "overlap_score": 25,
-      "extracted_keywords": [
-        "sell trade",
-        "up to",
-        "1m ago",
-        "mt limited",
-        "stocks etfs",
-        "cump ra",
-        "earn rewards",
-        "rewards safely"
-      ],
-      "keyword_gaps": [
-        "sell trade",
-        "up to",
-        "1m ago",
-        "mt limited",
-        "stocks etfs",
-        "cump ra"
+        "live gold",
+        "video news",
+        "gold prices",
+        "gold news",
+        "mining news",
+        "market news"
       ]
     }
   ],
@@ -187,22 +187,22 @@
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "sce.com": [
+    "t.me": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "login.live.com": [
+    "x-rates.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "xe.com": [
+    "bankrate.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
     ],
-    "crypto.com": [
+    "kitco.com": [
       {
         "error": "CrawlGraph API error: 429 Client Error: Too Many Requests for url: https://crawlgraph.com/api/v1/backlinks"
       }
@@ -215,7 +215,7 @@
       "related_ideas": [
         "crypto spot trading",
         "crypto spot",
-        "crypto spot prices",
+        "crypto spot price",
         "crypto spot etfs",
         "crypto spot etf list"
       ]
@@ -279,11 +279,11 @@
       "keyword": "view real",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "view realty",
-        "view real estate",
         "view real estate group",
-        "view real time satellite images",
-        "view real time map"
+        "view real estate",
+        "view realty",
+        "view real time map",
+        "view real estate group reviews"
       ]
     },
     {
@@ -303,9 +303,9 @@
       "related_ideas": [
         "power of attorney",
         "power off",
-        "power of attorney washington state",
-        "power of attorney form washington state",
-        "power of you extremely"
+        "power of attorney form",
+        "power off phone",
+        "power of you perfume"
       ]
     },
     {
@@ -314,9 +314,9 @@
       "related_ideas": [
         "of money",
         "of money and blood",
-        "of money and blood where to watch",
+        "of money on bets",
         "of money on nfl bets",
-        "of money on bets"
+        "of money and blood where to watch"
       ]
     }
   ],
