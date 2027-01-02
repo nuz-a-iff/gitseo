@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 05:04 UTC",
+  "last_updated": "2027-01-02 04:38 UTC",
   "target_url": "https://kraken.com",
   "domain": "kraken.com",
   "crawled_pages": [
@@ -85,94 +85,76 @@
     }
   ],
   "discovered_competitors": [
-    "pakatakanmotel.com",
-    "apmex.com",
-    "crypto.com",
-    "kitco.com"
+    "katesvacationhomes.net",
+    "open.spotify.com",
+    "login.live.com",
+    "crypto.com"
   ],
   "competitor_profiles": [
     {
-      "domain": "pakatakanmotel.com",
-      "title": "pakatakanmotel.com",
+      "domain": "katesvacationhomes.net",
+      "title": "katesvacationhomes.net",
       "pages_crawled": 0,
-      "overlap_score": 29,
+      "overlap_score": 75,
       "extracted_keywords": [
-        "pakatakanmotel"
+        "katesvacationhomes"
       ],
       "keyword_gaps": [
-        "pakatakanmotel"
+        "katesvacationhomes"
       ]
     },
     {
-      "domain": "apmex.com",
-      "title": "Precious Metals Dealer | Buy Gold and Silver | APMEX",
+      "domain": "open.spotify.com",
+      "title": "Spotify \u2013 Web Player",
       "pages_crawled": 4,
-      "overlap_score": 26,
+      "overlap_score": 29,
       "extracted_keywords": [
-        "spot price",
-        "of gold",
-        "gold spot",
-        "gold maple",
-        "oz gold",
-        "maple leaf",
-        "precious metals",
-        "price of"
+        "web player",
+        "spotify"
       ],
       "keyword_gaps": [
-        "spot price",
-        "of gold",
-        "gold spot",
-        "gold maple",
-        "oz gold",
-        "maple leaf"
+        "web player",
+        "spotify"
+      ]
+    },
+    {
+      "domain": "login.live.com",
+      "title": "Sign in to your Microsoft account",
+      "pages_crawled": 1,
+      "overlap_score": 29,
+      "extracted_keywords": [
+        "in to",
+        "to microsoft",
+        "microsoft account"
+      ],
+      "keyword_gaps": [
+        "in to",
+        "to microsoft",
+        "microsoft account"
       ]
     },
     {
       "domain": "crypto.com",
       "title": "Crypto.com: Buy, Sell, Trade Crypto, Stocks & More",
       "pages_crawled": 4,
-      "overlap_score": 25,
+      "overlap_score": 24,
       "extracted_keywords": [
         "sell trade",
         "up to",
-        "2m ago",
+        "ungraded 1m",
+        "1m ago",
         "mt limited",
         "stocks etfs",
         "cump ra",
-        "earn rewards",
-        "rewards safely"
+        "earn rewards"
       ],
       "keyword_gaps": [
         "sell trade",
         "up to",
-        "2m ago",
+        "ungraded 1m",
+        "1m ago",
         "mt limited",
-        "stocks etfs",
-        "cump ra"
-      ]
-    },
-    {
-      "domain": "kitco.com",
-      "title": "Live Gold Prices | Gold News And Analysis | Mining News | KITCO",
-      "pages_crawled": 4,
-      "overlap_score": 25,
-      "extracted_keywords": [
-        "live gold",
-        "video news",
-        "gold prices",
-        "gold news",
-        "mining news",
-        "market news",
-        "news analysis",
-        "exchange metal"
-      ],
-      "keyword_gaps": [
-        "live gold",
-        "video news",
-        "gold prices",
-        "gold news",
-        "mining news",
-        "market news"
+        "stocks etfs"
       ]
     }
   ],
@@ -250,99 +232,40 @@
         "cg_rank": 78
       }
     ],
-    "pakatakanmotel.com": [
+    "katesvacationhomes.net": [
       {
-        "linking_domain": "townofmiddletowndelcony.gov",
-        "num_hosts": 1,
-        "tld": "gov",
-        "cg_authority": 16,
-        "cg_rank": 2761542
-      },
-      {
-        "linking_domain": "locustgroveenterprises.com",
-        "num_hosts": 2,
-        "tld": "com",
-        "cg_authority": 12,
-        "cg_rank": 2725727
-      },
-      {
-        "linking_domain": "motelsweb.com",
-        "num_hosts": 2,
-        "tld": "com",
-        "cg_authority": 0,
-        "cg_rank": 124442618
+        "domain": "katesvacationhomes.net",
+        "release_id": "cc-main-2026-jul-aug-sep",
+        "release_label": "Jul-Sep 2026",
+        "total_linking_domains": 0,
+        "returned": 0,
+        "cg_authority": null,
+        "cg_rank": null,
+        "results": []
       }
     ],
-    "apmex.com": [
+    "open.spotify.com": [
       {
-        "linking_domain": "google.com",
-        "num_hosts": 18924,
-        "tld": "com",
-        "cg_authority": 94,
-        "cg_rank": 2
-      },
+        "domain": "open.spotify.com",
+        "release_id": "cc-main-2026-jul-aug-sep",
+        "release_label": "Jul-Sep 2026",
+        "total_linking_domains": 0,
+        "returned": 0,
+        "cg_authority": null,
+        "cg_rank": null,
+        "results": []
+      }
+    ],
+    "login.live.com": [
       {
-        "linking_domain": "wikipedia.org",
-        "num_hosts": 2050,
-        "tld": "org",
-        "cg_authority": 86,
-        "cg_rank": 35
-      },
-      {
-        "linking_domain": "github.com",
-        "num_hosts": 5953,
-        "tld": "com",
-        "cg_authority": 83,
-        "cg_rank": 21
-      },
-      {
-        "linking_domain": "amazonaws.com",
-        "num_hosts": 182758,
-        "tld": "com",
-        "cg_authority": 81,
-        "cg_rank": 48
-      },
-      {
-        "linking_domain": "blogspot.com",
-        "num_hosts": 4045210,
-        "tld": "com",
-        "cg_authority": 80,
-        "cg_rank": 106
-      },
-      {
-        "linking_domain": "github.io",
-        "num_hosts": 317964,
-        "tld": "io",
-        "cg_authority": 80,
-        "cg_rank": 78
-      },
-      {
-        "linking_domain": "medium.com",
-        "num_hosts": 112437,
-        "tld": "com",
-        "cg_authority": 79,
-        "cg_rank": 117
-      },
-      {
-        "linking_domain": "weebly.com",
-        "num_hosts": 519145,
-        "tld": "com",
-        "cg_authority": 76,
-        "cg_rank": 112
-      },
-      {
-        "linking_domain": "substack.com",
-        "num_hosts": 251926,
-        "tld": "com",
-        "cg_authority": 75,
-        "cg_rank": 263
-      },
-      {
-        "linking_domain": "vice.com",
-        "num_hosts": 210,
-        "tld": "com",
-        "cg_authority": 73,
-        "cg_rank": 912
+        "domain": "login.live.com",
+        "release_id": "cc-main-2026-jul-aug-sep",
+        "release_label": "Jul-Sep 2026",
+        "total_linking_domains": 0,
+        "returned": 0,
+        "cg_authority": null,
+        "cg_rank": null,
+        "results": []
       }
     ],
     "crypto.com": [
@@ -416,78 +339,6 @@
         "cg_authority": 81,
         "cg_rank": 38
       }
-    ],
-    "kitco.com": [
-      {
-        "linking_domain": "google.com",
-        "num_hosts": 18924,
-        "tld": "com",
-        "cg_authority": 94,
-        "cg_rank": 2
-      },
-      {
-        "linking_domain": "wikipedia.org",
-        "num_hosts": 2050,
-        "tld": "org",
-        "cg_authority": 86,
-        "cg_rank": 35
-      },
-      {
-        "linking_domain": "amazonaws.com",
-        "num_hosts": 182758,
-        "tld": "com",
-        "cg_authority": 81,
-        "cg_rank": 48
-      },
-      {
-        "linking_domain": "mozilla.org",
-        "num_hosts": 1159,
-        "tld": "org",
-        "cg_authority": 81,
-        "cg_rank": 61
-      },
-      {
-        "linking_domain": "blogspot.com",
-        "num_hosts": 4045210,
-        "tld": "com",
-        "cg_authority": 80,
-        "cg_rank": 106
-      },
-      {
-        "linking_domain": "github.io",
-        "num_hosts": 317964,
-        "tld": "io",
-        "cg_authority": 80,
-        "cg_rank": 78
-      },
-      {
-        "linking_domain": "shopify.com",
-        "num_hosts": 324,
-        "tld": "com",
-        "cg_authority": 80,
-        "cg_rank": 24
-      },
-      {
-        "linking_domain": "medium.com",
-        "num_hosts": 112437,
-        "tld": "com",
-        "cg_authority": 79,
-        "cg_rank": 117
-      },
-      {
-        "linking_domain": "squarespace.com",
-        "num_hosts": 104701,
-        "tld": "com",
-        "cg_authority": 79,
-        "cg_rank": 58
-      },
-      {
-        "linking_domain": "weebly.com",
-        "num_hosts": 519145,
-        "tld": "com",
-        "cg_authority": 76,
-        "cg_rank": 112
-      }
     ]
   },
   "keywords": [
@@ -495,9 +346,9 @@
       "keyword": "crypto spot",
       "rank": "Not in Top 15",
       "related_ideas": [
+        "crypto spot price",
         "crypto spot",
         "crypto spot trading",
-        "crypto spot price",
         "crypto spot etf list",
         "crypto spot etfs"
       ]
@@ -518,9 +369,9 @@
       "rank": "Not in Top 15",
       "related_ideas": [
         "exchange rates",
+        "exchange rates today",
         "exchange rates euro to dollar",
         "exchange rates currency converter",
-        "exchange rates today",
         "exchange rates pounds to dollars"
       ]
     },
@@ -561,9 +412,9 @@
       "keyword": "view real",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "view realty",
-        "view real estate",
         "view real estate group",
+        "view real estate",
+        "view realty",
         "view real time map",
         "view real drawing line ruler"
       ]
@@ -576,18 +427,18 @@
         "owen power",
         "owen power stats",
         "owen power contract",
-        "owen power draft"
+        "owen power wife"
       ]
     },
     {
       "keyword": "power of",
       "rank": "Not in Top 15",
       "related_ideas": [
-        "power of attorney",
         "power off",
-        "power of attorney form colorado",
+        "power of attorney",
+        "power off phone",
         "power of attorney form",
-        "power of vitality"
+        "power of you"
       ]
     },
     {
@@ -596,9 +447,9 @@
       "related_ideas": [
         "of money",
         "of money and blood",
-        "of money and blood where to watch",
         "of money on bets",
-        "of money on nfl bets"
+        "of money on nfl bets",
+        "of money and blood where to watch"
       ]
     }
   ],
@@ -641,7 +492,7 @@
       "meta_description": "Track live stock and ETF prices on Kraken. View real-time US equity quotes, daily movers, and market data for the stocks and ETFs available to trade.",
       "h1_count": 1,
       "images_without_alt": 2,
-      "internal_links_found": 113
+      "internal_links_found": 112
     },
     {
       "url": "https://www.kraken.com/prices/futures",
